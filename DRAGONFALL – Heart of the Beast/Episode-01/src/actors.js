@@ -132,7 +132,7 @@ export function player(t,r,o){
  const K=r==='K',M=r==='M',O=r==='O'
  const {root,hips,spine,head,limbs,pinion}=rigs[r]
  const {x=0,y=0,z=0,dir=1,scale=O?1.21:M?.935:1,lean=0,fall=0,tilt=0,run=0,phase=t*13,kneel=0,lift=0,reach=0,gesture=0,swing=2,spread=0,ember=0,draw=false,grip=false,flap=sin(t*3.1),twist=0,book=false}=o
- const amp=mouth(r,t),air=O?1.09:1,breath=2.2*sin(3.2*t+r.charCodeAt(0))+amp
+ const amp=o.silent?0:mouth(r,t),air=O?1.09:1,breath=2.2*sin(3.2*t+r.charCodeAt(0))+amp
  root.scale.set(.01*dir*scale,.01*scale,.01*scale);root.rotation.set(0,twist,-dir*fall,'YXZ');root.position.set(x,y,z)
  let bend=112-60*kneel+9*run*abs(cos(phase))
  hips.position.set(0,bend,0)
