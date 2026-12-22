@@ -1,0 +1,66 @@
+# Additional performance reel. Three scenes of 100, 125 and 75 seconds.
+2.2|P|Excuse me. Are you the monster?
+6.1|R|That depends. Who's asking?
+9.9|P|Pip. Kitchen apprentice. First day.
+14.7|R|Oh. Well, in that case, yes. Terribly frightening.
+20.1|R|Welcome to the dungeon.
+23.5|P|I have to get to the kitchen on floor two.
+27.3|P|My sister's down there. She missed the morning lift.
+32.4|R|The stairs only open for a victor.
+36.5|P|I've got this.
+40.2|R|That's a soup spoon.
+43.7|P|A ladle. You hold it by the end, like this.
+49.4|R|Careful. You'll take somebody's eye out.
+53.8|P|You don't have eyes.
+57.1|R|Well, now you're just being hurtful.
+62.4|P|We use it to send messages through the pipes.
+66.8|P|Three knocks means, is anybody there?
+73.1|R|And how do you answer?
+76.4|P|Like this!
+82.1|P|Oh, crumbs. Did I win?
+85.6|R|By a considerable margin.
+90.0|P|Keep the spoon. In case you want to call someone.
+95.3|R|Who would I call?
+101.2|R|It's just a line. I can put a toe over it.
+106.5|V|Then do it.
+109.5|R|You might want to stand back.
+116.75|W|Boundary violation.
+121.0|V|It's a chain. It's going through your ribs!
+126.2|R|It used to stop at the ankles.
+130.5|V|How long have you been trying?
+134.4|R|Every morning. Before the first challenger arrives.
+140.0|V|Give me your hand.
+143.5|R|Vale, the last person who tried that lost a finger.
+149.0|V|I've got ten.
+153.7|W|Release the prisoner.
+158.0|V|Prisoner? Who's he talking about?
+162.3|R|Duck!
+168.3|V|Those blades are coming back!
+173.3|R|Stay low. Listen.
+179.0|R|Can you hear it? Under the stone?
+184.3|V|Someone's knocking.
+187.5|R|The kitchen. Floor two.
+191.6|V|The whole east stair collapsed behind me.
+196.1|V|I thought they were all gone.
+200.5|R|Three knocks. They want to know if anyone's here.
+206.3|V|Tell them.
+213.1|R|They're alive.
+216.6|V|We could still get you out. Let me try.
+221.1|R|And leave them down there with him?
+226.7|V|Can you hear anything?
+231.0|R|No. The pipe broke with the bridge.
+236.2|P|Hello? Is that you, Mister Monster?
+241.6|R|Pip?
+244.4|P|My sister found the service lift!
+248.4|P|We got the whole kitchen out.
+252.3|V|How many?
+255.0|P|Twenty-three cooks, two cats, and a very angry chicken.
+261.3|R|Everybody made it?
+264.4|P|We heard you knock back. So we kept digging.
+270.2|R|I nearly didn't answer.
+274.0|P|Well, you did.
+277.5|P|I brought you something.
+282.7|R|A new spoon?
+285.7|P|A ladle. For when you want to call me.
+291.5|V|Looks like you've got a friend.
+295.0|R|Twenty-three, apparently. And two cats.

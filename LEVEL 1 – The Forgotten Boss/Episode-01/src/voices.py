@@ -1,13 +1,16 @@
 """Generate the three original performances locally from KittenTTS Mini 0.8."""
 from pathlib import Path
+import sys
 import numpy as np, soundfile as sf, json, hashlib, textwrap
 from scipy import signal
 from kittenml import KittenTTSOnnx
 out=Path('build')
 out.mkdir(exist_ok=True)
+extra='--story' in sys.argv
+reel='story' if extra else 'dialogue'
 sr=24000
 length=300
-voices={'R':('Jasper',1.03,1.02), 'V':('Luna',1.03,1.), 'W':('Bruno',.94,.76)}
+voices={'P':('Kiki',1.04,1.055),'R':('Jasper',1.03,1.02), 'V':('Luna',1.03,1.), 'W':('Bruno',.94,.76)}
 model=None
 env={r:np.zeros(length*24+1) for r in voices}
 dialogue=np.zeros(length*sr,dtype='f')
@@ -15,7 +18,7 @@ captions=[]
 def stamp(t):
     x=round(1000*t)
     return '00:%02d:%02d,%03d'%(x//60000,(x//1000)%60,x%1000)
-lines=[l.split('|') for l in Path('src/dialogue.txt').read_text().splitlines() if l and not l.startswith('#')]
+lines=[l.split('|') for l in Path('src/'+reel+'.txt').read_text().splitlines() if l and not l.startswith('#')]
 for k,(t,r,line,*alt) in enumerate(lines):
     t=float(t)
     gap=(float(lines[k+1][0]) if k+1<len(lines) else length)-t
@@ -23,7 +26,13 @@ for k,(t,r,line,*alt) in enumerate(lines):
     text=alt[0] if alt else line
     cache=out/(hashlib.sha256(str((name,speed,text)).encode()).hexdigest()[:16]+'.wav')
     if not cache.exists():
-        if not model: model=KittenTTSOnnx('./build',backend='cpu')
+        if not model:
+            import onnxruntime as ort
+            model=KittenTTSOnnx('./build',backend='cpu')
+            cfg=ort.SessionOptions()
+            cfg.inter_op_num_threads=1
+            cfg.intra_op_num_threads=1
+            model.model.session=ort.InferenceSession('build/kitten_tts_mini_v0_8.onnx',sess_options=cfg,providers=['CPUExecutionProvider'])
         a=model.generate(text,voice=name,speed=speed)
         sf.write(cache,a,sr,subtype='FLOAT')
     a=sf.read(cache)[0]
@@ -41,6 +50,6 @@ for k,(t,r,line,*alt) in enumerate(lines):
     for j in range(len(a)//1000):
         env[r][round(t*24)+j]=min(1,np.linalg.norm(a[j*1000:(j+1)*1000])/4)
     captions.append(f'{k+1}\n{stamp(t)} --> {stamp(t+min(gap-.08,max(1.05,sec+.18)))}\n'+textwrap.fill(line,38,break_on_hyphens=False)+'\n')
-Path('film/Level1-E01.en.srt').write_text('\n'.join(captions))
-(out/'talk.json').write_text(json.dumps({r:np.round(a,2).tolist() for r,a in env.items()}))
-sf.write(out/'dialogue.wav',dialogue,sr,subtype='FLOAT')
+(out/(reel+'.srt')).write_text('\n'.join(captions))
+(out/('pip.json' if extra else 'talk.json')).write_text(json.dumps({r:np.round(a,2).tolist() for r,a in env.items()}))
+sf.write(out/(reel+'.wav'),dialogue,sr,subtype='FLOAT')

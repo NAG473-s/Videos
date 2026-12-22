@@ -2,7 +2,6 @@
 from pathlib import Path
 import json, re, subprocess
 import numpy as np
-from scipy import signal
 import soundfile as sf
 
 film = Path('film/Level1-E01.mp4')
@@ -18,44 +17,44 @@ def subtitles(text):
          r'([\d,:]+) --> ([\d,:]+)\s+([^\n]+(?:\n[^\n]+)*)',text)]
 
 def verify_cues():
-    lines=[x.split('|') for x in Path('src/dialogue.txt').read_text().splitlines() if x and not x.startswith('#')]
+    lines=[x.split('|') for x in Path('film/Script.txt').read_text().splitlines() if x and not x.startswith('#')]
     cues=subtitles(Path('film/Level1-E01.en.srt').read_text())
-    assert len(lines)==len(cues)==65
+    assert len(lines)==len(cues)==130
     end=0
     for (a,b,text),(t,r,content,*_) in zip(cues,lines):
-        assert end<=a<b<=300000 and a==round(float(t)*1000) and content==text
+        assert end<=a<b<=600000 and a==round(float(t)*1000) and content==text
         end=b
     return cues
 
 def verify_picture():
     video,audio,subs=streams(film)
     assert (video['codec_name'],video['width'],video['height'])==('h264',1920,1080)
-    assert int(video['nb_frames'])==7200 and video['avg_frame_rate']=='24/1'
+    assert int(video['nb_frames'])==14400 and video['avg_frame_rate']=='24/1'
     assert audio['codec_name']=='aac' and int(audio['sample_rate'])==48000 and audio['channels']==2
-    for track in [audio,video]:assert abs(float(track['duration'])-300)<.05
+    for track in [audio,video]:assert abs(float(track['duration'])-600)<.05
     assert subs['codec_name']=='mov_text' and subs['tags']['language']=='eng'
     assert film.stat().st_size<100*1024**2
     cc=subprocess.check_output(['ffmpeg','-v','error','-i',str(film),'-map','0:s:0','-f','srt','-']).decode()
     assert verify_cues()==subtitles(cc)
     thumb,=streams('film/Thumbnail.jpg')
     assert (thumb['width'],thumb['height'])==(1920,1080)
-    print('Picture 1920x1080, 7,200 frames, 24 fps. Stereo AAC. 65 timed cues match the script and MP4.')
+    print('Picture 1920x1080, 14,400 frames, 24 fps. Stereo AAC. 130 timed cues match the script and MP4.')
     # Decode the entire movie and detect missing scenery or stuck frames between cuts.
     out=subprocess.check_output(['ffmpeg','-xerror','-v','error','-threads','3','-i',str(film),'-filter_threads','1','-vf','scale=80:45:flags=fast_bilinear,format=gray','-pix_fmt','gray','-f','rawvideo','-'])
-    frames=np.frombuffer(out,dtype=np.uint8).reshape((7200,-1))
+    frames=np.frombuffer(out,dtype=np.uint8).reshape((14400,-1))
     blanks=np.flatnonzero(frames.std(axis=1)<4)
-    assert not any(.7<i/24<298.9 for i in blanks),blanks
+    assert not any(.7<i/24<598.9 for i in blanks),blanks
     change=np.abs(np.diff(frames[::2].astype(float),axis=0)).mean(axis=1)
     assert min(np.convolve(change,np.ones(24),mode='valid'))>1.
     print('Full picture decode OK. No blank or frozen scene.')
     # Check that the AAC master and the source mix have the same timing.
     wav=subprocess.check_output(['ffmpeg','-v','error','-i',str(film),'-map','0:a','-ac','1','-ar','24000','-f','f32le','-'])
     samples=np.frombuffer(wav,dtype='<f4')
-    ref=sf.read('build/mix.wav',dtype='float32')[0].mean(axis=1)
-    for start in [1,70,146,224,288]:
+    ref=sf.read('build/episode.wav',dtype='float32')[0].mean(axis=1)
+    for start in [1,39,86,149,205,252,304,352,380,420,469,511,562,586]:
         k=start*24000
         assert np.corrcoef(samples[k:k+96000],ref[k:k+96000])[0,1]>.95
-    print('Master audio checked against the source in all five minutes.')
+    print('Master audio checked against the source in all ten minutes.')
 if __name__=='__main__':
     verify_cues()
     verify_picture()

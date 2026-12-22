@@ -107,7 +107,7 @@ function written(t){
   loc(0,-109);logo(t,.69);end()
   label('TO BE CONTINUED',640,456,24,gold,sans,'center',8)
   label('PICTURE    Three.js      /      ENGLISH VOICES    KittenTTS',640,557,17,'#e3dbed',sans,'center',2)
-  label('RUST    Jasper           VALE    Luna           WARDEN    Bruno',640,597,15,'#baaac4',sans,'center',1)
+  label('RUST   Jasper         VALE   Luna         WARDEN   Bruno         PIP   Kiki',640,597,15,'#baaac4',sans,'center',1)
  }
 }
 export function picture(t){
@@ -190,3 +190,4 @@ export function picture(t){
  loc();c.globalAlpha*=1-step(t,0,.6)+step(t,298.9,300);rect(0,0,W,H,'#050410');end()
  end()
 }
+export {burst as hitFx,spoon as ladle,flash as lightFlash}

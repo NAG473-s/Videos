@@ -1,8 +1,9 @@
 import {T,c,pi,sin,cos,abs,min,max,path,loc,end,oval,line,poly,rect,star,grad,glow,ink,cream,gold,hot,mint,scene,bone,world,vec,plane,project,pt,sizeAt,step,rand} from './ink.js'
-import {face,mask,skull} from './faces.js'
+import {face,mask,skull,pipFace} from './faces.js'
 import {readFileSync} from 'node:fs'
-const envelopes=JSON.parse(readFileSync('build/talk.json','utf8'))
-const profiles={R:[88,146,183,12,30,10.5,.83],V:[118,191,232,11,26,9,.795],W:[148,250,333,27,64,27,1]}
+let envelopes=JSON.parse(readFileSync('build/talk.json','utf8'))
+export function setPerformance(file){envelopes=JSON.parse(readFileSync(file,'utf8'))}
+const profiles={P:[81,126,165,11,24,9,.93],R:[88,146,183,12,30,10.5,.83],V:[118,191,232,11,26,9,.795],W:[148,250,333,27,64,27,1]}
 const rigs={}
 for(let r in profiles){
  const root=bone(scene),hip=bone(root),chest=bone(hip),head=bone(chest),limbs=[]
@@ -76,7 +77,7 @@ export function shadow(p){
 }
 export function actor(r,t,opt){
  const {x,y=0,z=0,dir=1,lean=0,tilt=0,run=0,phase=t*13,swing=1.98,lift=0,crouch=0,angry=0,fall=0,nod=0,gesture=0,scale=1,wind=1,drop=0,twist=0,reach=0}=opt
- const [L,S,H,w,B,A,hsize]=profiles[r],R=r==='R',V=r==='V',W=r==='W'
+ const [L,S,H,w,B,A,hsize]=profiles[r],P=r==='P',R=r==='R',V=r==='V',W=r==='W'
  const {root,hip,chest,head,limbs}=rigs[r]
  const amp=envelopes[r][Math.round(t*24)]||0
  const breath=2.1*sin(t*3+S)+.7*sin(t*5)+1.4*amp
@@ -101,8 +102,8 @@ export function actor(r,t,opt){
   loc(x,y,rot+ang*dir,dir*sizeAt(p)*scale*.01*s,sizeAt(p)*scale*.01*s)
   fn();end()
  }
- const steel=V?'#225371':W?'#4c2146':'#333452',rim=V?'#8ae5e2':W?'#bd5360':'#7c92ae'
- const col=V?mint:W?hot:'#ff4f39'
+ const steel=P?'#226055':V?'#225371':W?'#4c2146':'#333452',rim=P?'#bdd995':V?'#8ae5e2':W?'#bd5360':'#7c92ae'
+ const col=P?'#f2993a':V?mint:W?hot:'#ff4f39'
  if(W){char(head,()=>clock(t));char(chest,()=>{loc(0,-106);wing(t);end()})}
  if(V||W||R)char(chest,()=>{
   loc(0,-(S-L),0,W?2.4:R?.82:1)
@@ -153,6 +154,11 @@ export function actor(r,t,opt){
   path('M-7 36L8 35 13 58 1 63 -11 56Z',V?'#0a9590':W?'#931138':'#be2849',ink,1.25)
   path('M-23 35L-30 47 -18 44M22 33L27 45 14 42',null,gold,1)
   star(0,46,6,gold)
+  if(P){
+   path('M-16 0L16 0 21 52 -22 52Z','#ffe3ae',ink,1.4)
+   path('M-12 22L13 22 12 35 1 39 -12 34Z','#df9f66',ink,1.2)
+   star(1,28,5,cream)
+  }
   if(W){star(0,7,16,hot);glow(0,7,25,hot)}
   end()
  })
@@ -161,7 +167,7 @@ export function actor(r,t,opt){
   path('M-31 -26L-8 -15 19 -18 29 -24 22 -3 8 6 -21 3Z',V?'#0c5974':'#c01d38',ink,2)
   end()
  })
- if(!W)char(chest,()=>{loc(-10,-(S-L)-12-breath);scarf(t,wind,V);end()})
+ if(!W&&!P)char(chest,()=>{loc(-10,-(S-L)-12-breath);scarf(t,wind,V);end()})
  if(!W)char(chest,()=>{
   loc(0,-(S-L)-9-breath,0,1.04)
   path('M-36 -14Q1 1 33 -12L36 0 25 14 5 23 -30 11 -39 1Z',V?'#0b7e89':'#af1641',ink,2)
@@ -172,7 +178,7 @@ export function actor(r,t,opt){
  char(head,()=>{
   const bl=1-step(abs((t+S*.01)%3.73-1.6),.14,.02)
   if(W)mask(t,amp)
-  else (R?skull:face)(t,amp,bl,angry)
+  else (P?pipFace:R?skull:face)(t,amp,bl,angry)
  },hsize,tilt+nod+.045*sin(t*2.6)+amp*.056)
  arm(limbs[0])
  return {head:world(head),hand:world(limbs[0].hand)}

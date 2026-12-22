@@ -1,0 +1,131 @@
+# Start | voice | English caption (final cut)
+1|R|My name is Rust.
+3.7|R|I guard the first floor of the deepest dungeon in the world.
+9.1|R|And this morning, I lost a duel to a wooden spoon.
+16.7|R|That's ninety-eight thousand, four hundred and twelve defeats.
+22.2|R|Still level one.
+25|R|The spoon was enchanted.
+28.2|R|Probably.
+38.7|P|Excuse me. Are you the monster?
+42.6|R|That depends. Who's asking?
+46.4|P|Pip. Kitchen apprentice. First day.
+51.2|R|Oh. Well, in that case, yes. Terribly frightening.
+56.6|R|Welcome to the dungeon.
+60|P|I have to get to the kitchen on floor two.
+63.8|P|My sister's down there. She missed the morning lift.
+68.9|R|The stairs only open for a victor.
+73|P|I've got this.
+76.7|R|That's a soup spoon.
+80.2|P|A ladle. You hold it by the end, like this.
+85.9|R|Careful. You'll take somebody's eye out.
+90.3|P|You don't have eyes.
+93.6|R|Well, now you're just being hurtful.
+98.9|P|We use it to send messages through the pipes.
+103.3|P|Three knocks means, is anybody there?
+109.6|R|And how do you answer?
+112.9|P|Like this!
+118.6|P|Oh, crumbs. Did I win?
+122.1|R|By a considerable margin.
+126.5|P|Keep the spoon. In case you want to call someone.
+131.8|R|Who would I call?
+137.4|R|For three hundred years, I've stood on this bridge.
+142|R|You beat me, you get a key. The stairs open.
+146.7|R|Everybody goes down.
+150.1|R|Nobody ever comes running back up.
+157|V|Get away from the stairs!
+162.6|R|Lady Vale?
+165|R|They put your face on the money.
+168.2|V|Can you still fight?
+170.5|R|Depends. Are you carrying any cutlery?
+174.6|V|Rust. Please. I need you to protect me.
+181.5|R|From what?
+187.3|W|Champion. Return to the final floor.
+193.5|R|You brought the Warden all the way up here?
+197.1|V|He was right behind me for a hundred flights.
+201.1|V|I was hoping he'd get tired.
+204.1|R|He doesn't have lungs.
+206.6|V|Neither do you. Come on!
+211|V|Watch his sword.
+219|V|Every time that bell rings, he copies my last sword technique.
+224.4|V|Twice the force. Exactly the same direction.
+229.5|R|So we drop our swords.
+232.1|V|Then he walks over here and steps on us.
+237.1|W|The gate will close.
+242.1|R|See that white line? Get across it. You'll be safe.
+247.3|V|You can't cross with me, can you?
+251.2|R|It's just a line. I can put a toe over it.
+256.5|V|Then do it.
+259.5|R|You might want to stand back.
+266.75|W|Boundary violation.
+271|V|It's a chain. It's going through your ribs!
+276.2|R|It used to stop at the ankles.
+280.5|V|How long have you been trying?
+284.4|R|Every morning. Before the first challenger arrives.
+290|V|Give me your hand.
+293.5|R|Vale, the last person who tried that lost a finger.
+299|V|I've got ten.
+303.7|W|Release the prisoner.
+308|V|Prisoner? Who's he talking about?
+312.3|R|Duck!
+318.3|V|Those blades are coming back!
+323.3|R|Stay low. Listen.
+329|R|Can you hear it? Under the stone?
+334.3|V|Someone's knocking.
+337.5|R|The kitchen. Floor two.
+341.6|V|The whole east stair collapsed behind me.
+346.1|V|I thought they were all gone.
+350.5|R|Three knocks. They want to know if anyone's here.
+356.3|V|Tell them.
+363.1|R|They're alive.
+366.6|V|We could still get you out. Let me try.
+371.1|R|And leave them down there with him?
+376.8|R|Well, somebody has to be here tomorrow.
+380.8|R|The kid with the spoon has a sister.
+386|V|You remember everyone who beats you?
+390|R|My bones do. Every last move.
+394|R|Even yours.
+398|V|I was twelve. That was my first sword.
+402.4|R|It was twice your size.
+405.4|V|I couldn't even lift it.
+408.1|R|So you drove it straight down, into a crack in the stone.
+414.4|R|The tile flipped up. My head went over the railing.
+419|V|I climbed down to get it.
+422.5|R|You were the only one who ever did.
+429.2|R|Wait. That crack.
+432.6|R|How many bells until the gate shuts?
+435.6|V|One.
+437.4|R|I need him on the middle tile.
+441.1|V|Rust, that's the thinnest part of the bridge.
+445.2|R|I know. I'm the one who sweeps it.
+449.3|V|Hey, big guy! You wanted the champion?
+453.45|V|Here I am!
+460.4|W|One final stroke.
+464|V|Now!
+466|R|Let's see if I remember this right.
+474.6|R|Straight down.
+480.3|R|Twice the force.
+489.4|V|Rust!
+494.4|R|You came back.
+497.4|V|I told you. I always get the head.
+503.3|R|Three hundred years.
+506|R|My first win.
+510.2|V|Can you hear anything?
+514.5|R|No. The pipe broke with the bridge.
+519.7|P|Hello? Is that you, Mister Monster?
+525.1|R|Pip?
+527.9|P|My sister found the service lift!
+531.9|P|We got the whole kitchen out.
+535.8|V|How many?
+538.5|P|Twenty-three cooks, two cats, and a very angry chicken.
+544.8|R|Everybody made it?
+547.9|P|We heard you knock back. So we kept digging.
+553.7|R|I nearly didn't answer.
+557.5|P|Well, you did.
+561|P|I brought you something.
+566.2|R|A new spoon?
+569.2|P|A ladle. For when you want to call me.
+575|V|Looks like you've got a friend.
+578.5|R|Twenty-three, apparently. And two cats.
+584.7|V|Rust? There's writing under your tile.
+589.1|V|Prisoner number one.
+592.5|V|Rust.

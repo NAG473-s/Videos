@@ -13,19 +13,23 @@ For three hundred years, he's guarded the first floor of a dungeon. Beat him, ta
 Then Lady Vale, the knight whose face is on every coin in the kingdom, comes running up the stairs. Something from the final floor is right behind her.
 
 **LEVEL 1 – The Forgotten Boss**
-Episode 01 · Twice the Force
+Episode 01 · Twice the Force (10:00)
 
 00:00 The wooden spoon
-00:30 LEVEL 1
-00:53 A knight on the run
-01:22 The Warden
-01:49 Watch his sword
-02:21 The white line
-02:52 Vale's first sword
-03:24 The crack
-03:50 One last bell
-04:28 A promise kept
-04:44 Under the stone
+00:36 Pip's first day
+01:38 Three knocks
+02:16 The first floor
+02:33 A knight on the run
+03:02 The Warden
+03:29 Watch his sword
+04:10 The white line
+05:12 Duck!
+05:26 A message from below
+06:36 Vale's first sword
+07:09 The crack
+07:35 One last bell
+08:28 The service lift
+09:43 Under the stone
 
 An original animated fantasy short in English. The characters and bridge were built with Three.js and a custom cel renderer. The English voices were synthesized locally with KittenTTS. Music and sound effects were composed and synthesized for this episode.
 

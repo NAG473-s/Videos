@@ -1,6 +1,8 @@
 """Original score, foley, stereo positioning and the final surround of the bridge."""
 from functools import lru_cache
 import numpy as np
+import sys
+extra="--story" in sys.argv
 from scipy import signal
 import soundfile as sf
 S=24000
@@ -103,56 +105,60 @@ def phrase(at,beat,mel,p='flute',level=.036):
   if m:tone(time,m,round(n*beat+.16 if p=='flute' else 2.4,3),p,level,-.16)
   time+=beat*n
 theme=[(69,1.5),(72,.5),(74,2),(76,1),(77,2),(72,1),(69,2),(67,1),(65,2),(64,1),(62,2)]
-cue(.15,11.8,'dbca','light',.79)
-cue(16.36,11,'dgca','light',.61)
-cue(30.16,6.45,'dbca','title',1.22)
-phrase(30.17,.392,theme,'flute',.062)
-cue(37,13.4,'dbfc','light',.71)
-cue(50.36,10,'exad','battle',.95)
-cue(61,14.4,'bgca','light',.62)
-cue(75,7.3,'ex','doom',.59)
-cue(82.36,13.34,'dxea','doom',1.03)
-cue(96.5,12,'bgca','light',.55)
-cue(109.53,9.12,'dexad','battle',1.08)
-cue(119.1,17.1,'dgbxe','doom',.74)
-cue(136.14,10.43,'axb','doom',.84)
-cue(147,17,'gfdcb','memory',.56)
-cue(164.63,7.05,'ga','memory',.74)
-phrase(165,.72,theme,'glass',.027)
-cue(171.72,26.5,'bfcdgbca','memory',.92)
-phrase(172.83,.77,theme,'flute',.029)
-phrase(191.2,.53,theme,'glass',.041)
-cue(203.98,19.84,'dgexdbca','doom',.74)
-cue(223.86,16.56,'dgexdbca','battle',.93)
-cue(240.44,10.6,'dbfgca','battle',1.09)
-cue(251.1,5.05,'dx','doom',.8)
-cue(256.2,10.25,'dgbxea','battle',1)
-cue(268.4,16,'bfcdbg','memory',.79)
-phrase(271,.81,theme,'flute',.035)
-cue(284.67,7.3,'ex','doom',.64)
-cue(293.8,5.66,'dbcd','title',.96)
-phrase(293.8,.335,theme,'glass',.055)
-# Bells, wind and combat
 for i in range(2):
  for j in range(30):
   t=seconds(12)
   a=(wind(t,135,540)*.67+wind(t,580,1720)*.18)*taper(t,1.4,2)
   add(fx,10*j,a,.0055,(i-.5)*1.6)
-for at,p in [(12.45,.75),(14.07,.6),(30.18,1.5),(54.2,.62),(59.7,1),(83.5,1.25),(86,1.55),(113.6,.9),(115.9,1.48),(117.2,.93),(136.12,1),(186.9,.7),(190.4,.74),(204,.72),(230.3,1.2),(232,1.2),(233.5,1.32),(238,.93),(245.4,1),(248,1.14),(251.1,1.21),(253.4,.9),(256.2,1.55),(257.4,1.4),(260,1),(263.2,.9),(266.4,.88),(277.1,.82),(289,1),(293.8,1.38)]:drum(at,p)
-for a in [12.4,13.64,29.88,36.57,52.92,55.25,58.4,59.7,82.83,85.86,109.53,113.32,115.76,116.75,139.9,171.61,186.72,190.42,191.31,200.8,204,229.9,237.8,238.7,243.15,245.4,247.94,250.9,253.38,256,257.24,262.87,265.88,266.47,268.43,287.9,293.79]:
- whoosh(a,.86 if a>112 else .64,.32*sinpan(a),.8 if a not in [29.88,82.83,171.61,191.31,200.8,257.24] else 2.1)
-for at in [12.45,14.05,16.47,30.18,42.23,44.82,59.74,110.26,113.6,117.16,141.59,168.61,171.73,186.9,190.37,193.66,204.24,238.24,245.4,248,251.12,263.26,266.4,276.75,277.1,278.1]:
- bell(at,110*2**(rng.choice([12,17,19,24,29,31])/12),.51,.21*sinpan(at))
-for at in [83.5,86.05,114.65,136.12,253.4,289,293.8]:bell(at,110 if at==114.65 or at==253.4 else 82.4,1.14,0,True)
-for at in [59.73,113.66,115.92,186.9,251.1,256.2,257.3,260,263.1]:shatter(at,1.21 if at==256.2 else .67)
-march(53.22,17,.266,.39,.2)
-march(230.3,5,.78,.62,.22)
-march(242.91,8,.31,.52,-.23)
-march(263.79,9,.267,.42,-.22)
-for j in range(6):
- t=seconds(.23);add(fx,12.46+j*.14,wave(t,780-62*j)*np.exp(-28*t)*taper(t,.003,.05),.09,-.25)
+if extra:
+ from story_score import arrange
+ arrange(cue,phrase,theme,tone,bell,whoosh,shatter,drum,march,sinpan)
+else:
+ cue(.15,11.8,'dbca','light',.79)
+ cue(16.36,11,'dgca','light',.61)
+ cue(30.16,6.45,'dbca','title',1.22)
+ phrase(30.17,.392,theme,'flute',.062)
+ cue(37,13.4,'dbfc','light',.71)
+ cue(50.36,10,'exad','battle',.95)
+ cue(61,14.4,'bgca','light',.62)
+ cue(75,7.3,'ex','doom',.59)
+ cue(82.36,13.34,'dxea','doom',1.03)
+ cue(96.5,12,'bgca','light',.55)
+ cue(109.53,9.12,'dexad','battle',1.08)
+ cue(119.1,17.1,'dgbxe','doom',.74)
+ cue(136.14,10.43,'axb','doom',.84)
+ cue(147,17,'gfdcb','memory',.56)
+ cue(164.63,7.05,'ga','memory',.74)
+ phrase(165,.72,theme,'glass',.027)
+ cue(171.72,26.5,'bfcdgbca','memory',.92)
+ phrase(172.83,.77,theme,'flute',.029)
+ phrase(191.2,.53,theme,'glass',.041)
+ cue(203.98,19.84,'dgexdbca','doom',.74)
+ cue(223.86,16.56,'dgexdbca','battle',.93)
+ cue(240.44,10.6,'dbfgca','battle',1.09)
+ cue(251.1,5.05,'dx','doom',.8)
+ cue(256.2,10.25,'dgbxea','battle',1)
+ cue(268.4,16,'bfcdbg','memory',.79)
+ phrase(271,.81,theme,'flute',.035)
+ cue(284.67,7.3,'ex','doom',.64)
+ cue(293.8,5.66,'dbcd','title',.96)
+ phrase(293.8,.335,theme,'glass',.055)
+ # Bells, wind and combat
+ for at,p in [(12.45,.75),(14.07,.6),(30.18,1.5),(54.2,.62),(59.7,1),(83.5,1.25),(86,1.55),(113.6,.9),(115.9,1.48),(117.2,.93),(136.12,1),(186.9,.7),(190.4,.74),(204,.72),(230.3,1.2),(232,1.2),(233.5,1.32),(238,.93),(245.4,1),(248,1.14),(251.1,1.21),(253.4,.9),(256.2,1.55),(257.4,1.4),(260,1),(263.2,.9),(266.4,.88),(277.1,.82),(289,1),(293.8,1.38)]:drum(at,p)
+ for a in [12.4,13.64,29.88,36.57,52.92,55.25,58.4,59.7,82.83,85.86,109.53,113.32,115.76,116.75,139.9,171.61,186.72,190.42,191.31,200.8,204,229.9,237.8,238.7,243.15,245.4,247.94,250.9,253.38,256,257.24,262.87,265.88,266.47,268.43,287.9,293.79]:
+  whoosh(a,.86 if a>112 else .64,.32*sinpan(a),.8 if a not in [29.88,82.83,171.61,191.31,200.8,257.24] else 2.1)
+ for at in [12.45,14.05,16.47,30.18,42.23,44.82,59.74,110.26,113.6,117.16,141.59,168.61,171.73,186.9,190.37,193.66,204.24,238.24,245.4,248,251.12,263.26,266.4,276.75,277.1,278.1]:
+  bell(at,110*2**(rng.choice([12,17,19,24,29,31])/12),.51,.21*sinpan(at))
+ for at in [83.5,86.05,114.65,136.12,253.4,289,293.8]:bell(at,110 if at==114.65 or at==253.4 else 82.4,1.14,0,True)
+ for at in [59.73,113.66,115.92,186.9,251.1,256.2,257.3,260,263.1]:shatter(at,1.21 if at==256.2 else .67)
+ march(53.22,17,.266,.39,.2)
+ march(230.3,5,.78,.62,.22)
+ march(242.91,8,.31,.52,-.23)
+ march(263.79,9,.267,.42,-.22)
+ for j in range(6):
+  t=seconds(.23);add(fx,12.46+j*.14,wave(t,780-62*j)*np.exp(-28*t)*taper(t,.003,.05),.09,-.25)
 # Dialogue and room tone
-speech=sf.read('build/dialogue.wav',dtype='float32')[0]
+speech=sf.read('build/story.wav' if extra else 'build/dialogue.wav',dtype='float32')[0]
 def room(x,decay,mix):
  t=seconds(decay)
  y=track()
@@ -164,7 +170,7 @@ def room(x,decay,mix):
   a=x[:,j] if x.ndim==2 else x
   y[:,j]=a+mix*signal.oaconvolve(a,ir)[:len(a)]
  return y
-for start,stop in [(87,92.9),(137,140),(235,237.9)]:
+for start,stop in ([(116.68,120.7),(153.64,157.58)] if extra else [(87,92.9),(137,140),(235,237.9)]):
  i,j=round(S*start),round(S*stop)
  a=speech[i:j].copy()
  for delay,g in [(.031,.28),(.093,.21),(.16,.11),(.331,.09)]:
@@ -175,4 +181,4 @@ duck=1-.56*np.clip(duck/.045,0,1)
 a=room(speech,1.47,.125)+room(music,2.65,.36)*duck[:,None]+room(fx,1.65,.24)*(.55+.45*duck[:,None])
 a=np.tanh(a*1.28)*.88
 a[-S:]*=np.linspace(1,0,S)[:,None]
-sf.write('build/mix.wav',a,S,subtype='PCM_24')
+sf.write('build/story_mix.wav' if extra else 'build/mix.wav',a,S,subtype='PCM_24')

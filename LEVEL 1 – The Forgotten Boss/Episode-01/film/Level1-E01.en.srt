@@ -30,246 +30,523 @@ The spoon was enchanted.
 Probably.
 
 8
-00:00:37,400 --> 00:00:40,141
+00:00:38,700 --> 00:00:41,384
+Excuse me. Are you the monster?
+
+9
+00:00:42,600 --> 00:00:45,334
+That depends. Who's asking?
+
+10
+00:00:46,400 --> 00:00:50,258
+Pip. Kitchen apprentice. First day.
+
+11
+00:00:51,200 --> 00:00:56,485
+Oh. Well, in that case, yes. Terribly
+frightening.
+
+12
+00:00:56,600 --> 00:00:58,224
+Welcome to the dungeon.
+
+13
+00:01:00,000 --> 00:01:02,279
+I have to get to the kitchen on floor
+two.
+
+14
+00:01:03,800 --> 00:01:07,458
+My sister's down there. She missed the
+morning lift.
+
+15
+00:01:08,900 --> 00:01:11,059
+The stairs only open for a victor.
+
+16
+00:01:13,000 --> 00:01:14,169
+I've got this.
+
+17
+00:01:16,700 --> 00:01:18,108
+That's a soup spoon.
+
+18
+00:01:20,200 --> 00:01:23,687
+A ladle. You hold it by the end, like
+this.
+
+19
+00:01:25,900 --> 00:01:28,943
+Careful. You'll take somebody's eye
+out.
+
+20
+00:01:30,300 --> 00:01:31,723
+You don't have eyes.
+
+21
+00:01:33,600 --> 00:01:35,930
+Well, now you're just being hurtful.
+
+22
+00:01:38,900 --> 00:01:41,591
+We use it to send messages through the
+pipes.
+
+23
+00:01:43,300 --> 00:01:45,564
+Three knocks means, is anybody there?
+
+24
+00:01:49,600 --> 00:01:50,883
+And how do you answer?
+
+25
+00:01:52,900 --> 00:01:53,950
+Like this!
+
+26
+00:01:58,600 --> 00:02:01,129
+Oh, crumbs. Did I win?
+
+27
+00:02:02,100 --> 00:02:03,993
+By a considerable margin.
+
+28
+00:02:06,500 --> 00:02:10,024
+Keep the spoon. In case you want to
+call someone.
+
+29
+00:02:11,800 --> 00:02:12,923
+Who would I call?
+
+30
+00:02:17,400 --> 00:02:20,141
 For three hundred years, I've stood on
 this bridge.
 
-9
-00:00:42,000 --> 00:00:45,283
+31
+00:02:22,000 --> 00:02:25,283
 You beat me, you get a key. The stairs
 open.
 
-10
-00:00:46,700 --> 00:00:48,313
+32
+00:02:26,700 --> 00:02:28,313
 Everybody goes down.
 
-11
-00:00:50,100 --> 00:00:52,478
+33
+00:02:30,100 --> 00:02:32,478
 Nobody ever comes running back up.
 
-12
-00:00:57,000 --> 00:00:58,800
+34
+00:02:37,000 --> 00:02:38,800
 Get away from the stairs!
 
-13
-00:01:02,600 --> 00:01:03,700
+35
+00:02:42,600 --> 00:02:43,700
 Lady Vale?
 
-14
-00:01:05,000 --> 00:01:06,769
+36
+00:02:45,000 --> 00:02:46,769
 They put your face on the money.
 
-15
-00:01:08,200 --> 00:01:09,765
+37
+00:02:48,200 --> 00:02:49,765
 Can you still fight?
 
-16
-00:01:10,500 --> 00:01:13,667
+38
+00:02:50,500 --> 00:02:53,667
 Depends. Are you carrying any cutlery?
 
-17
-00:01:14,600 --> 00:01:19,120
+39
+00:02:54,600 --> 00:02:59,120
 Rust. Please. I need you to protect
 me.
 
-18
-00:01:21,500 --> 00:01:22,550
+40
+00:03:01,500 --> 00:03:02,550
 From what?
 
-19
-00:01:27,300 --> 00:01:31,861
+41
+00:03:07,300 --> 00:03:11,861
 Champion. Return to the final floor.
 
-20
-00:01:33,500 --> 00:01:35,802
+42
+00:03:13,500 --> 00:03:15,802
 You brought the Warden all the way up
 here?
 
-21
-00:01:37,100 --> 00:01:40,123
+43
+00:03:17,100 --> 00:03:20,123
 He was right behind me for a hundred
 flights.
 
-22
-00:01:41,100 --> 00:01:43,262
+44
+00:03:21,100 --> 00:03:23,262
 I was hoping he'd get tired.
 
-23
-00:01:44,100 --> 00:01:45,490
+45
+00:03:24,100 --> 00:03:25,490
 He doesn't have lungs.
 
-24
-00:01:46,600 --> 00:01:49,197
+46
+00:03:26,600 --> 00:03:29,197
 Neither do you. Come on!
 
-25
-00:01:51,000 --> 00:01:52,423
+47
+00:03:31,000 --> 00:03:32,423
 Watch his sword.
 
-26
-00:01:59,000 --> 00:02:03,425
+48
+00:03:39,000 --> 00:03:43,425
 Every time that bell rings, he copies
 my last sword technique.
 
-27
-00:02:04,400 --> 00:02:08,414
+49
+00:03:44,400 --> 00:03:48,414
 Twice the force. Exactly the same
 direction.
 
-28
-00:02:09,500 --> 00:02:11,230
+50
+00:03:49,500 --> 00:03:51,230
 So we drop our swords.
 
-29
-00:02:12,100 --> 00:02:15,134
+51
+00:03:52,100 --> 00:03:55,134
 Then he walks over here and steps on
 us.
 
-30
-00:02:17,100 --> 00:02:19,388
+52
+00:03:57,100 --> 00:03:59,388
 The gate will close.
 
-31
-00:02:22,100 --> 00:02:26,638
+53
+00:04:02,100 --> 00:04:06,638
 See that white line? Get across it.
 You'll be safe.
 
-32
-00:02:27,300 --> 00:02:29,822
+54
+00:04:07,300 --> 00:04:09,822
 You can't cross with me, can you?
 
-33
-00:02:31,800 --> 00:02:34,284
+55
+00:04:11,200 --> 00:04:14,461
+It's just a line. I can put a toe over
+it.
+
+56
+00:04:16,500 --> 00:04:17,670
+Then do it.
+
+57
+00:04:19,500 --> 00:04:21,126
+You might want to stand back.
+
+58
+00:04:26,750 --> 00:04:29,025
+Boundary violation.
+
+59
+00:04:31,000 --> 00:04:34,519
+It's a chain. It's going through your
+ribs!
+
+60
+00:04:36,200 --> 00:04:38,289
+It used to stop at the ankles.
+
+61
+00:04:40,500 --> 00:04:42,699
+How long have you been trying?
+
+62
+00:04:44,400 --> 00:04:48,184
+Every morning. Before the first
+challenger arrives.
+
+63
+00:04:50,000 --> 00:04:51,427
+Give me your hand.
+
+64
+00:04:53,500 --> 00:04:56,722
+Vale, the last person who tried that
+lost a finger.
+
+65
+00:04:59,000 --> 00:05:00,425
+I've got ten.
+
+66
+00:05:03,700 --> 00:05:05,743
+Release the prisoner.
+
+67
+00:05:08,000 --> 00:05:10,968
+Prisoner? Who's he talking about?
+
+68
+00:05:12,300 --> 00:05:13,350
+Duck!
+
+69
+00:05:18,300 --> 00:05:20,323
+Those blades are coming back!
+
+70
+00:05:23,300 --> 00:05:25,515
+Stay low. Listen.
+
+71
+00:05:29,000 --> 00:05:31,760
+Can you hear it? Under the stone?
+
+72
+00:05:34,300 --> 00:05:35,879
+Someone's knocking.
+
+73
+00:05:37,500 --> 00:05:39,824
+The kitchen. Floor two.
+
+74
+00:05:41,600 --> 00:05:44,584
+The whole east stair collapsed behind
+me.
+
+75
+00:05:46,100 --> 00:05:48,015
+I thought they were all gone.
+
+76
+00:05:50,500 --> 00:05:53,943
+Three knocks. They want to know if
+anyone's here.
+
+77
+00:05:56,300 --> 00:05:57,350
+Tell them.
+
+78
+00:06:03,100 --> 00:06:04,239
+They're alive.
+
+79
+00:06:06,600 --> 00:06:10,112
+We could still get you out. Let me
+try.
+
+80
+00:06:11,100 --> 00:06:12,812
+And leave them down there with him?
+
+81
+00:06:16,800 --> 00:06:19,284
 Well, somebody has to be here
 tomorrow.
 
-34
-00:02:35,800 --> 00:02:38,011
+82
+00:06:20,800 --> 00:06:23,011
 The kid with the spoon has a sister.
 
-35
-00:02:41,000 --> 00:02:43,387
+83
+00:06:26,000 --> 00:06:28,387
 You remember everyone who beats you?
 
-36
-00:02:45,000 --> 00:02:47,992
+84
+00:06:30,000 --> 00:06:32,992
 My bones do. Every last move.
 
-37
-00:02:49,000 --> 00:02:50,206
+85
+00:06:34,000 --> 00:06:35,206
 Even yours.
 
-38
-00:02:53,000 --> 00:02:56,838
+86
+00:06:38,000 --> 00:06:41,838
 I was twelve. That was my first sword.
 
-39
-00:02:57,400 --> 00:02:59,117
+87
+00:06:42,400 --> 00:06:44,117
 It was twice your size.
 
-40
-00:03:00,400 --> 00:03:02,235
+88
+00:06:45,400 --> 00:06:47,235
 I couldn't even lift it.
 
-41
-00:03:03,100 --> 00:03:06,309
+89
+00:06:48,100 --> 00:06:51,309
 So you drove it straight down, into a
 crack in the stone.
 
-42
-00:03:09,400 --> 00:03:13,142
+90
+00:06:54,400 --> 00:06:58,142
 The tile flipped up. My head went over
 the railing.
 
-43
-00:03:14,000 --> 00:03:15,862
+91
+00:06:59,000 --> 00:07:00,862
 I climbed down to get it.
 
-44
-00:03:17,500 --> 00:03:19,448
+92
+00:07:02,500 --> 00:07:04,448
 You were the only one who ever did.
 
-45
-00:03:24,200 --> 00:03:26,318
+93
+00:07:09,200 --> 00:07:11,318
 Wait. That crack.
 
-46
-00:03:27,600 --> 00:03:30,092
+94
+00:07:12,600 --> 00:07:15,092
 How many bells until the gate shuts?
 
-47
-00:03:30,600 --> 00:03:31,650
+95
+00:07:15,600 --> 00:07:16,650
 One.
 
-48
-00:03:32,400 --> 00:03:34,321
+96
+00:07:17,400 --> 00:07:19,321
 I need him on the middle tile.
 
-49
-00:03:36,100 --> 00:03:39,221
+97
+00:07:21,100 --> 00:07:24,221
 Rust, that's the thinnest part of the
 bridge.
 
-50
-00:03:40,200 --> 00:03:42,925
+98
+00:07:25,200 --> 00:07:27,925
 I know. I'm the one who sweeps it.
 
-51
-00:03:44,300 --> 00:03:48,243
+99
+00:07:29,300 --> 00:07:33,243
 Hey, big guy! You wanted the champion?
 
-52
-00:03:48,450 --> 00:03:49,914
+100
+00:07:33,450 --> 00:07:34,914
 Here I am!
 
-53
-00:03:55,400 --> 00:03:57,665
+101
+00:07:40,400 --> 00:07:42,665
 One final stroke.
 
-54
-00:03:59,000 --> 00:04:00,050
+102
+00:07:44,000 --> 00:07:45,050
 Now!
 
-55
-00:04:01,000 --> 00:04:02,983
+103
+00:07:46,000 --> 00:07:47,983
 Let's see if I remember this right.
 
-56
-00:04:09,600 --> 00:04:10,801
+104
+00:07:54,600 --> 00:07:55,801
 Straight down.
 
-57
-00:04:15,300 --> 00:04:16,695
+105
+00:08:00,300 --> 00:08:01,695
 Twice the force.
 
-58
-00:04:24,400 --> 00:04:25,450
+106
+00:08:09,400 --> 00:08:10,450
 Rust!
 
-59
-00:04:29,400 --> 00:04:30,588
+107
+00:08:14,400 --> 00:08:15,588
 You came back.
 
-60
-00:04:32,400 --> 00:04:35,714
+108
+00:08:17,400 --> 00:08:20,714
 I told you. I always get the head.
 
-61
-00:04:38,300 --> 00:04:39,774
+109
+00:08:23,300 --> 00:08:24,774
 Three hundred years.
 
-62
-00:04:41,000 --> 00:04:42,187
+110
+00:08:26,000 --> 00:08:27,187
 My first win.
 
-63
-00:04:44,700 --> 00:04:48,133
+111
+00:08:30,200 --> 00:08:31,972
+Can you hear anything?
+
+112
+00:08:34,500 --> 00:08:37,472
+No. The pipe broke with the bridge.
+
+113
+00:08:39,700 --> 00:08:42,856
+Hello? Is that you, Mister Monster?
+
+114
+00:08:45,100 --> 00:08:46,150
+Pip?
+
+115
+00:08:47,900 --> 00:08:50,022
+My sister found the service lift!
+
+116
+00:08:51,900 --> 00:08:53,749
+We got the whole kitchen out.
+
+117
+00:08:55,800 --> 00:08:56,858
+How many?
+
+118
+00:08:58,500 --> 00:09:01,992
+Twenty-three cooks, two cats, and a
+very angry chicken.
+
+119
+00:09:04,800 --> 00:09:06,308
+Everybody made it?
+
+120
+00:09:07,900 --> 00:09:11,278
+We heard you knock back. So we kept
+digging.
+
+121
+00:09:13,700 --> 00:09:15,291
+I nearly didn't answer.
+
+122
+00:09:17,500 --> 00:09:18,637
+Well, you did.
+
+123
+00:09:21,000 --> 00:09:22,383
+I brought you something.
+
+124
+00:09:26,200 --> 00:09:27,367
+A new spoon?
+
+125
+00:09:29,200 --> 00:09:32,105
+A ladle. For when you want to call me.
+
+126
+00:09:35,000 --> 00:09:36,912
+Looks like you've got a friend.
+
+127
+00:09:38,500 --> 00:09:42,024
+Twenty-three, apparently. And two
+cats.
+
+128
+00:09:44,700 --> 00:09:48,133
 Rust? There's writing under your tile.
 
-64
-00:04:49,100 --> 00:04:50,833
+129
+00:09:49,100 --> 00:09:50,833
 Prisoner number one.
 
-65
-00:04:52,500 --> 00:04:53,550
+130
+00:09:52,500 --> 00:09:53,550
 Rust.
