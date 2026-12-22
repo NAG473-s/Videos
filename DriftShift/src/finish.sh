@@ -22,11 +22,18 @@ function encode_film() {
 case "$1" in
   wide) encode_film wide 1680 Drift-Shift ;;
   short) encode_film short 702 Drift-Shift-Short ;;
-  bells)
+  bells|cars)
+    if [ "$1" = "cars" ]; then
+      folder=Floor-03/
+      name=Real-Car
+    else
+      folder=Floor-02/
+      name=Which-Bell
+    fi
     for num in $(seq 636 647); do
       printf -v frame "%05d" "$num"
-      cp ../Floor-02/Which-Bell.jpg "build/bells1920/$frame.jpg"
+      cp "../$folder$name.jpg" "build/${1}1920/$frame.jpg"
     done
-    encode_film bells 648 Which-Bell Floor-02/ ;;
+    encode_film "$1" 648 "$name" "$folder" ;;
   *) exit 2 ;;
 esac

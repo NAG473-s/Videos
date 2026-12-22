@@ -1,11 +1,12 @@
 import * as T from 'three';
+import { createRace } from './cars.js';
 import { createBellGame } from './bells.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 const params = new URLSearchParams(location.search),
   mode = params.get('mode'),
-  portrait = mode === 'short' || mode === 'bells',
+  portrait = mode === 'short' || mode === 'bells' || mode === 'cars',
   size = Number(params.get('size') || 1280);
 const w = portrait ? Math.round((size * 9) / 16) : size,
   h = portrait ? size : Math.round((size * 9) / 16);
@@ -774,8 +775,7 @@ function guy(q, time, x, z, yaw, run = 1, crash = -1) {
   q.head.rotation.x = 0.1 * run + 0.337 * bounce(crash, 4);
   for (let o of q.wheels) o.rotation.x = time * 15 * run;
 }
-function car(t, x, z, yaw, v, up = 1, gun = 1, drift = 0) {
-  let q = hero;
+function car(t, x, z, yaw, v, up = 1, gun = 1, drift = 0, q = hero) {
   q.g.visible = true;
   q.g.position.set(x, 0, z);
   q.g.rotation.y = yaw;
@@ -1401,8 +1401,10 @@ function cover(which) {
   return cv.toDataURL('image/jpeg', 0.962);
 }
 if (mode === 'cover') window.take = cover;
-if (mode === 'bells') {
-  const shot = createBellGame({
+if (mode === 'bells' || mode === 'cars') {
+  const setup = mode === 'cars' ? createRace : createBellGame;
+  const shot = setup({
+    rally,
     T,
     R,
     w,

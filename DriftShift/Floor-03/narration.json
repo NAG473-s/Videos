@@ -1,0 +1,14 @@
+[
+  ["stole", "This ghost stole my car.", 1.06],
+  ["copies", "And made two copies!", 1.00],
+  ["gate", "I've only got one gate.", 1.04],
+  ["which", "Which car do I stop?", 1.03],
+  ["pick", "A, B, or C?", 0.96],
+  ["look", "Watch the floor.", 0.97],
+  ["real", "It's C!", 0.98],
+  ["dust", "Only the real brushes wipe away the dust.", 1.08],
+  ["drop", "Drop the gate!", 0.96],
+  ["win", "Ha! I got my car back!", 1.01],
+  ["wait", "Wait a second.", 1.09],
+  ["wheel", "He took the steering wheel!", 0.97]
+]
