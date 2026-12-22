@@ -1,0 +1,29 @@
+<!doctype html><link rel="icon" href="data:," /><meta charset="utf-8" /><title>Drift Shift • Three.js</title>
+<style>
+  @font-face {
+    font-family: Race;
+    src: url('fonts/BarlowCondensed-ExtraBoldItalic.ttf');
+  }
+  * {
+    margin: 0;
+  }
+  body {
+    display: grid;
+    background: #101029;
+    place-content: center;
+    height: 100dvh;
+  }
+  canvas {
+    max-width: 100vw;
+    max-height: 100dvh;
+  }
+</style>
+<script type="importmap">
+  {
+    "imports": {
+      "three": "./node_modules/three/build/three.module.js",
+      "three/addons/": "./node_modules/three/examples/jsm/"
+    }
+  }
+</script>
+<script type="module" src="./film.js"></script>

@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 titles.py
+export XDG_CACHE_HOME="$PWD/build/cache"
+mkdir -p "$XDG_CACHE_HOME"
+function encode_film() {
+  local mode="$1" frames="$2" name="$3"
+  local filter="scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,eq=saturation=1.09:contrast=1.038:brightness=-0.006,ass=build/$mode.ass:fontsdir=fonts"
+  ffmpeg -y -hide_banner -loglevel warning -nostats -framerate 24 -i "build/${mode}1920/%05d.jpg" -i "build/$mode.wav" \
+    -filter_threads 2 -vf "$filter" -af volume=0.8dB -c:v libx264 -preset fast -crf 17 -maxrate 9400k -bufsize 15000k -threads 4 -pix_fmt yuv420p \
+    -profile:v high -level:v 4.1 -g 48 -colorspace bt709 -color_trc bt709 -color_primaries bt709 -color_range tv \
+    -c:a aac -b:a 256k -ar 48000 -movflags +faststart -metadata title="$name" -metadata:s:a:0 language=eng "../$name.mp4"
+  test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 "../$name.mp4")" = "$frames"
+}
+case "$1" in
+  wide) encode_film wide 1680 Drift-Shift ;;
+  short) encode_film short 702 Drift-Shift-Short ;;
+  *) exit 2 ;;
+esac
