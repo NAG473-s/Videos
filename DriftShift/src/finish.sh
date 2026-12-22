@@ -7,11 +7,17 @@ mkdir -p "$XDG_CACHE_HOME"
 function encode_film() {
   local mode="$1" frames="$2" name="$3"
   local filter="scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,eq=saturation=1.09:contrast=1.038:brightness=-0.006,ass=build/$mode.ass:fontsdir=fonts"
-  ffmpeg -y -hide_banner -loglevel warning -nostats -framerate 24 -i "build/${mode}1920/%05d.jpg" -i "build/$mode.wav" \
-    -filter_threads 2 -vf "$filter" -af volume=0.8dB -c:v libx264 -preset fast -crf 17 -maxrate 9400k -bufsize 15000k -threads 4 -pix_fmt yuv420p \
-    -profile:v high -level:v 4.1 -g 48 -colorspace bt709 -color_trc bt709 -color_primaries bt709 -color_range tv \
-    -c:a aac -b:a 256k -ar 48000 -movflags +faststart -metadata title="$name" -metadata:s:a:0 language=eng "../$name.mp4"
-  test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 "../$name.mp4")" = "$frames"
+  if [ "${REUSE_ENCODE:-0}" != "1" ]; then
+    ffmpeg -y -hide_banner -loglevel warning -nostats -framerate 24 -i "build/${mode}1920/%05d.jpg" -i "build/$mode.wav" \
+      -filter_threads 2 -vf "$filter" -af volume=0.8dB -c:v libx264 -preset fast -crf 17 -maxrate 9400k -bufsize 15000k -threads 4 -pix_fmt yuv420p \
+      -profile:v high -level:v 4.1 -g 48 -colorspace bt709 -color_trc bt709 -color_primaries bt709 -color_range tv \
+      -c:a aac -b:a 256k -ar 48000 -movflags +faststart -metadata title="$name" -metadata:s:a:0 language=eng "build/$name.mp4"
+  fi
+  # Preserve explicit BT.709 tags even when the browser supplies a JPEG ICC profile.
+  ffmpeg -y -loglevel error -i "build/$name.mp4" -map 0 -c copy \
+    -bsf:v h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1 \
+    -colorspace bt709 -color_trc bt709 -color_primaries bt709 -movflags +faststart "../$name.mp4"
+  test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of default=noprint_wrappers=1:nokey=1 "../$name.mp4")" = "$frames"
 }
 case "$1" in
   wide) encode_film wide 1680 Drift-Shift ;;
