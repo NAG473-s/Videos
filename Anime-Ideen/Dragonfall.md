@@ -15,3 +15,17 @@ Kael fängt die Klinge eines königlichen Jägers mit der bloßen Hand. Das Drac
 ## Wendung
 
 Die Drachen beschützten die Menschheit vor etwas, das seit ihrem Tod immer näher kommt. Die letzte vollständige Verwandlung könnte die Welt retten. Wird Kael dann noch wissen, wen er beschützen wollte?
+
+## Technischer Hinweis
+
+Geplant ist eine englischsprachige Produktion in der eigenen Projektumgebung.
+
+- **[Three.js](https://threejs.org/)** für die 3D-Szenen, Figurenanimation, Kamerafahrten und Effekte. Ein eigener Zeichenstil mit Konturen und abgestuften Schatten gibt den Bildern den Anime-Look.
+- **[KittenTTS Mini 0.8](https://huggingface.co/KittenML/kitten-tts-mini-0.8)** für lokal erzeugte englische Dialoge. Die Lautstärke der einzelnen Sprachspuren steuert die Mundbewegungen.
+- **Node.js und Canvas** für das Zeichnen der Einzelbilder, **Python** für Tonmischung und Untertitel sowie **[FFmpeg](https://ffmpeg.org/)** für Schnitt und MP4-Export mit H.264 und AAC.
+
+Nach der Einrichtung und dem Download der Modellgewichte laufen Bild- und Sprachberechnung lokal. Es ist kein externer Dienst für die Sprachsynthese nötig.
+
+### Umsetzungsidee
+
+Kaels Drachenschuppen lassen sich als Gruppe kleiner 3D-Platten entlang seines Arms anordnen. Bei jeder Verwandlung klappen mehr davon auf. Für den Drachenklang kann eine zweite, tiefer gestimmte Spur unter Kaels englischer Stimme liegen.
