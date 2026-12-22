@@ -1,10 +1,11 @@
 import * as T from 'three';
+import { createBellGame } from './bells.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 const params = new URLSearchParams(location.search),
   mode = params.get('mode'),
-  portrait = mode === 'short',
+  portrait = mode === 'short' || mode === 'bells',
   size = Number(params.get('size') || 1280);
 const w = portrait ? Math.round((size * 9) / 16) : size,
   h = portrait ? size : Math.round((size * 9) / 16);
@@ -671,7 +672,7 @@ function hotel() {
   box(lift, 0, 6.98, 0, 5.25, 2.61, 0.835, 0x573428);
   box(lift, 0, 6.795, 0.449, 4.33, 1.442, 0.12, gold, 0.09);
   box(lift, 0, 6.795, 0.536, 4.193, 1.277, 0.129, navy, 0.059);
-  words(lift, 'FLOOR  01', 0, 6.783, 0.61, 3.336, 1.09);
+  words(lift, mode === 'bells' ? 'FLOOR  02' : 'FLOOR  01', 0, 6.783, 0.61, 3.336, 1.09);
   box(lift, 0, 3, -4.432, 5.61, 8, 0.27, 0x315971);
   box(lift, 0, 3.95, -3.937, 6, 6, 0.22, 0x1ba5bf, 0, 0.1, 0.79);
   bake(lift);
@@ -1400,7 +1401,72 @@ function cover(which) {
   return cv.toDataURL('image/jpeg', 0.962);
 }
 if (mode === 'cover') window.take = cover;
-if (!params.has('offline')) {
+if (mode === 'bells') {
+  const shot = createBellGame({
+    T,
+    R,
+    w,
+    h,
+    cam,
+    scene,
+    V,
+    group,
+    box,
+    ball,
+    line,
+    ring,
+    cyl,
+    rod,
+    words,
+    bake,
+    glow,
+    shadow,
+    mesh,
+    aim,
+    view,
+    at,
+    lobby,
+    garage,
+    forest,
+    ghost,
+    hero,
+    bolt,
+    impact,
+    crew,
+    bubbles,
+    foam,
+    motes,
+    car,
+    track,
+    light,
+    roadLight,
+    doors,
+    step,
+    sat,
+    mix,
+    bounce,
+    jolt,
+    gold,
+    brass,
+    navy,
+    black,
+    red,
+    ice,
+    white,
+    deep,
+    col,
+    steel,
+  });
+  window.take = shot;
+  if (!params.has('offline')) {
+    const start = performance.now();
+    const play = (now) => {
+      shot(((now - start) / 1000) % 26.5, false);
+      requestAnimationFrame(play);
+    };
+    requestAnimationFrame(play);
+  }
+} else if (!params.has('offline')) {
   const start = performance.now();
   function play(now) {
     draw(((now - start) / 1000) % (portrait ? 29.25 : 70));

@@ -343,10 +343,10 @@ def srt_stamp(t):
     return f"00:{ms // 60000:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
-def speech(cues, target):
-    captions = []
-    for i, (name, at) in enumerate(cues.items()):
-        y, sr = sf.read("narration/" + name + ".flac")
+def speech(cues, target, folder=Path("narration"), script=lines, effects=()):
+    timed = list(effects)
+    for name, at in cues.items():
+        y, sr = sf.read(folder / (name + ".flac"))
         if name == "yes" and cues is short:
             y = y[round(sr * 1.04) :]
         y = signal.resample_poly(y, SR, sr)
@@ -357,14 +357,18 @@ def speech(cues, target):
         y = 0.855 * np.tanh(y * 1.28)
         add(at, y, 1.0, 0, 0)
         line = (
-            lines[name]
+            script[name]
             .replace(" the bellhop hunts", "\nthe bellhop hunts")
             .replace("in a circle, with", "in a circle,\nwith")
         )
         if name == "yes" and cues is short:
             line = "I love those dwarves."
         end = min(len(mix) / SR, at + len(y) / SR + 0.079)
-        captions.append(f"{i + 1}\n{srt_stamp(at)} --> {srt_stamp(end)}\n{line}\n")
+        timed.append((at, end, line))
+    captions = [
+        f"{i}\n{srt_stamp(at)} --> {srt_stamp(end)}\n{text}\n"
+        for i, (at, end, text) in enumerate(sorted(timed), 1)
+    ]
     Path("../" + target + ".en.srt").write_text("\n".join(captions), encoding="utf-8")
 
 
@@ -453,6 +457,10 @@ def sound(short_mode):
     for f in (38, 45, 50, 53, 60):
         note(end + 2.691, f, 1.636, 0.094, "stabs", rng.uniform(-0.418, 0.418))
     thump(length - 0.332, 0.241)
+    master(build / ("short.wav" if short_mode else "wide.wav"))
+
+
+def master(output):
     # Duck the score beneath the voice and keep a little stereo room ambience.
     envelope = signal.fftconvolve(
         np.abs(mix[:, 0, 0]), np.ones(13200) / 13200, mode="same"
@@ -469,7 +477,7 @@ def sound(short_mode):
     y = np.tanh(y * 1.043)
     y[-4800:] *= np.linspace(1, 0, 4800)[:, None]
     write(
-        build / ("short.wav" if short_mode else "wide.wav"),
+        output,
         SR,
         (y * 31600).astype("int16"),
     )

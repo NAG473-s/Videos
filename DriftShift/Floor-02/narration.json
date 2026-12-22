@@ -1,0 +1,12 @@
+[
+  ["key", "Keep your eyes on my car key.", 1.05],
+  ["bet", "Lose track of it, and this ghost gets my car.", 1.09],
+  ["middle", "It starts in the middle.", 1.09],
+  ["fast", "Think you can keep up?", 1.09],
+  ["choose", "One, two, or three?", 1.00],
+  ["reveal", "Number one!", 1.00],
+  ["saved", "We saved my car!", 1.01],
+  ["engine", "Wait. Why is my engine running?", 1.10],
+  ["spare", "He had a spare!", 1.01],
+  ["hat", "It was on his hat the whole time!", 1.08]
+]
