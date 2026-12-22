@@ -1,0 +1,131 @@
+# Seconds | role | English captions | optional pronunciation
+# 01. The old story
+1.25|K|My sister says I draw dragons wrong.
+5.6|K|She says their wings were wide enough to cover the sea.
+10.8|K|I tell her it's a small book.
+15.1|K|A thousand years ago, we killed the last of them.
+20.45|K|We cut out their hearts, and forged them into swords.
+26.1|K|So why was one still beating?
+# 02. The west bell
+39.3|M|Hold still? You're the one who's moving.
+43.2|K|You're on a roof, Mira. In a gale.|You're on a roof, Meera. In a gale.
+47.6|M|It's a breeze.
+51.1|K|It just took the south flag.
+55.6|M|That's the third one this week.
+59.1|K|There. Finished.
+62.4|M|Let me see.
+66.1|M|You left out the scar again.
+69.6|K|I thought you hated it.
+72.7|M|I fell off the orchard wall getting you out of that tree.
+78.1|M|I earned it.
+81.5|K|You pushed me out of that tree.
+85.1|M|And you got down, didn't you?
+89.7|K|Fair enough. One scar.
+95.3|M|Write my name underneath. Like Dad used to.
+100.2|K|I think I'll remember my own sister.
+104.6|M|You forgot your boots yesterday.
+108.5|K|It was warm.
+113.2|M|Wait. Did you touch the bell?
+117.1|K|The rope's in your hand.
+# 03. The hunter
+122.4|M|Two short. One long.
+126.7|K|Dad's signal. Come home before the tide turns.
+131.4|M|Listen. It's coming from the cliffs.
+136.5|O|It's coming from him.
+140.7|K|Who are you?
+143.2|O|Captain Orin. Royal hunt.|Captain Orrin. Royal hunt.
+147.3|O|Keep your hands where I can see them.
+151.4|M|Put that blade away. He's seventeen.
+155.8|O|Seventeen years ago, a woman stole a coal from the royal forge.
+162.4|O|She carried it all the way to this tower.
+167.0|K|My mother worked at that forge.
+170.9|O|Your mother asked me to look the other way.
+175.35|O|I did.
+178.4|M|Then do it again.
+182.6|O|The lower harbor vanished this morning.
+187.25|O|I watched six ships go under on a flat sea.
+192.65|O|My sword woke up for the first time in a century.
+198.0|O|It's calling for the coal.
+201.8|K|You want to search the tower? Go ahead.
+206.3|O|Take a breath, boy.
+211.1|M|Kael? The light. It's under your shirt.|Kale? The light. It's under your shirt.
+216.6|K|Why does it hurt?
+219.6|O|Forgive me.
+# 04. A minute under water
+224.7|M|Kael!|Kale!
+231.5|K|I remember the cold.
+236.2|K|I remember trying to breathe.
+241.0|K|And then my heart stopped.
+249.6|D|Only the first one.
+254.0|K|Where am I?
+257.7|D|In the space between two beats.
+262.0|K|You're a dragon.
+265.8|D|You always make my wings too small.
+270.8|K|That voice. You used to sing to me.
+275.6|D|Your mother taught me the words.
+280.2|D|You were born with a failing heart. She gave you mine.
+286.6|K|Is she here?
+290.6|D|No, little flame.
+295.0|D|But someone up there is still calling your name.
+300.1|M|Kael. Come on. Breathe.|Kale. Come on. Breathe.
+305.0|K|Send me back.
+308.7|D|I can lend you my shape.
+312.6|D|Each time you change, a memory burns away.
+318.4|K|Which one?
+321.5|D|You won't know until you reach for it.
+327.0|K|Then give me the hand that stops that sword.
+# 05. Two beats
+335.5|O|You should be dead.
+339.6|K|I was.
+344.1|M|Your hand!
+348.2|O|Let go of the blade.
+352.8|K|Listen to it.
+358.0|K|Two hearts. Same beat.
+362.4|D|That blade was my brother.
+367.3|O|What did you say?
+371.1|K|Can you hear her too?
+375.7|M|The bell. It's playing Dad's signal again.
+380.2|K|What signal?
+384.0|M|Two short. One long. You just said it.
+389.2|K|I don't know that tune.
+394.4|D|The first ember is gone.
+399.1|O|Look at the horizon.
+# 06. The thing below
+405.6|M|The sea is standing up.
+410.8|D|For a thousand years, the dead have held the door.
+416.5|D|Now something on the other side has found the latch.
+422.0|O|We thought the dragons were trying to burn our cities.
+427.4|K|You were holding it back.
+431.2|D|Look where the fire falls.
+436.7|M|The harbor! There are people on the seawall!
+441.7|O|My blade can reach the breach. Get me to the edge!
+449.4|O|It's too far.
+453.3|K|Mira, how wide did you say those wings were?|Meera, how wide did you say those wings were?
+459.0|M|Kael, you already forgot the signal.|Kale, you already forgot the signal.
+464.35|M|What if it's Dad this time?
+468.3|K|Then tell me about him.
+472.3|K|I like the one where he stole a boat.
+476.9|M|He borrowed it.
+480.2|K|For eleven years?
+484.5|M|Give me the book.
+488.3|M|I'll keep it safe.
+492.8|K|All right, little flame.
+496.6|K|Let's get your brother home.
+# 07. Flight
+503.6|D|Open your wings.
+510.7|O|Take the sword!
+518.1|M|Higher, Kael!|Higher, Kale!
+524.8|D|Now. Through the eye.
+534.5|K|Come home.
+# 08. Six lines
+543.7|M|Kael! Can you hear me?|Kale! Can you hear me?
+548.5|K|The people on the wall?
+552.3|M|Safe. All of them.
+557.1|K|Is that my book?
+560.4|M|Here.
+564.9|K|I drew you.
+569.0|M|You even got the scar right.
+573.2|K|Mira.|Meera.
+576.9|K|I'm sorry. How do we know each other?
+583.6|M|Well, once there was a boy stuck in a tree.
+589.5|M|And I got him down.

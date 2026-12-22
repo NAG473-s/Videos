@@ -15,3 +15,5 @@ A kitchen apprentice challenges Rust with a wooden ladle. A few hours later, thr
 Every episode runs **about ten minutes**, including the title and end credits. The series uses English dialogue and English subtitles. Episodes are numbered in viewing order. Each tells a complete adventure and leaves a clue about why Rust is bound to the bridge.
 
 The picture uses a Three.js scene and articulated characters with a custom ink and cel renderer. KittenTTS generates the English voices locally. Production scripts, the YouTube description and upload assets live in the episode folder.
+
+[YouTube Studio · Series artwork and description](YouTube-Show/)
