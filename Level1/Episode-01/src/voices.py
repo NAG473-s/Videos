@@ -1,0 +1,46 @@
+"""Generate the three original performances locally from KittenTTS Mini 0.8."""
+from pathlib import Path
+import numpy as np, soundfile as sf, json, hashlib, textwrap
+from scipy import signal
+from kittenml import KittenTTSOnnx
+out=Path('build')
+out.mkdir(exist_ok=True)
+sr=24000
+length=300
+voices={'R':('Jasper',1.03,1.02), 'V':('Luna',1.03,1.), 'W':('Bruno',.94,.76)}
+model=None
+env={r:np.zeros(length*24+1) for r in voices}
+dialogue=np.zeros(length*sr,dtype='f')
+captions=[]
+def stamp(t):
+    x=round(1000*t)
+    return '00:%02d:%02d,%03d'%(x//60000,(x//1000)%60,x%1000)
+lines=[l.split('|') for l in Path('src/dialogue.txt').read_text().splitlines() if l and not l.startswith('#')]
+for k,(t,r,line,*alt) in enumerate(lines):
+    t=float(t)
+    gap=(float(lines[k+1][0]) if k+1<len(lines) else length)-t
+    name,speed,pitch=voices[r]
+    text=alt[0] if alt else line
+    cache=out/(hashlib.sha256(str((name,speed,text)).encode()).hexdigest()[:16]+'.wav')
+    if not cache.exists():
+        if not model: model=KittenTTSOnnx('./build',backend='cpu')
+        a=model.generate(text,voice=name,speed=speed)
+        sf.write(cache,a,sr,subtype='FLOAT')
+    a=sf.read(cache)[0]
+    voiced=np.where(abs(a)>.007)[0]
+    a=a[max(0,voiced[0]-1550):voiced[-1]+2600]
+    if pitch!=1: a=signal.resample_poly(a,100,round(100*pitch))
+    a=signal.sosfilt(signal.butter(2,80,fs=sr,btype='high',output='sos'),a)
+    a=np.tanh(.148*a/(np.sqrt(np.mean(a*a))+1e-6))*.8
+    a[:240]*=np.linspace(0,1,240)
+    a[-480:]*=np.linspace(1,0,480)
+    sec=len(a)/sr
+    print('OVERLAP' if sec>gap-.18 else 'ok',t,r,round(sec,2),round(gap-sec,2),line)
+    cut=round(t*sr)
+    dialogue[cut:cut+len(a)]+=a
+    for j in range(len(a)//1000):
+        env[r][round(t*24)+j]=min(1,np.linalg.norm(a[j*1000:(j+1)*1000])/4)
+    captions.append(f'{k+1}\n{stamp(t)} --> {stamp(t+min(gap-.08,max(1.05,sec+.18)))}\n'+textwrap.fill(line,38,break_on_hyphens=False)+'\n')
+Path('film/Level1-E01.en.srt').write_text('\n'.join(captions))
+(out/'talk.json').write_text(json.dumps({r:np.round(a,2).tolist() for r,a in env.items()}))
+sf.write(out/'dialogue.wav',dialogue,sr,subtype='FLOAT')

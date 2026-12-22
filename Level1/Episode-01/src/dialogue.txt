@@ -1,0 +1,66 @@
+# Seconds | voice | English caption | optional spoken variant
+1.0|R|My name is Rust.
+3.7|R|I guard the first floor of the deepest dungeon in the world.
+9.1|R|And this morning, I lost a duel to a wooden spoon.
+16.7|R|That's ninety-eight thousand, four hundred and twelve defeats.
+22.2|R|Still level one.
+25.0|R|The spoon was enchanted.
+28.2|R|Probably.
+37.4|R|For three hundred years, I've stood on this bridge.
+42.0|R|You beat me, you get a key. The stairs open.
+46.7|R|Everybody goes down.
+50.1|R|Nobody ever comes running back up.
+57.0|V|Get away from the stairs!
+62.6|R|Lady Vale?
+65.0|R|They put your face on the money.
+68.2|V|Can you still fight?
+70.5|R|Depends. Are you carrying any cutlery?
+74.6|V|Rust. Please. I need you to protect me.
+81.5|R|From what?
+87.3|W|Champion. Return to the final floor.
+93.5|R|You brought the Warden all the way up here?
+97.1|V|He was right behind me for a hundred flights.
+101.1|V|I was hoping he'd get tired.
+104.1|R|He doesn't have lungs.
+106.6|V|Neither do you. Come on!
+111.0|V|Watch his sword.
+119.0|V|Every time that bell rings, he copies my last sword technique.
+124.4|V|Twice the force. Exactly the same direction.
+129.5|R|So we drop our swords.
+132.1|V|Then he walks over here and steps on us.
+137.1|W|The gate will close.
+142.1|R|See that white line? Get across it. You'll be safe.
+147.3|V|You can't cross with me, can you?
+151.8|R|Well, somebody has to be here tomorrow.
+155.8|R|The kid with the spoon has a sister.
+161.0|V|You remember everyone who beats you?
+165.0|R|My bones do. Every last move.
+169.0|R|Even yours.
+173.0|V|I was twelve. That was my first sword.
+177.4|R|It was twice your size.
+180.4|V|I couldn't even lift it.
+183.1|R|So you drove it straight down, into a crack in the stone.
+189.4|R|The tile flipped up. My head went over the railing.
+194.0|V|I climbed down to get it.
+197.5|R|You were the only one who ever did.
+204.2|R|Wait. That crack.
+207.6|R|How many bells until the gate shuts?
+210.6|V|One.
+212.4|R|I need him on the middle tile.
+216.1|V|Rust, that's the thinnest part of the bridge.
+220.2|R|I know. I'm the one who sweeps it.
+224.3|V|Hey, big guy! You wanted the champion?
+228.2|V|Here I am!
+235.4|W|One final stroke.
+239.0|V|Now!
+241.0|R|Let's see if I remember this right.
+249.6|R|Straight down.
+255.3|R|Twice the force.
+264.4|V|Rust!
+269.4|R|You came back.
+272.4|V|I told you. I always get the head.
+278.3|R|Three hundred years.
+281.0|R|My first win.
+284.7|V|Rust? There's writing under your tile.
+289.1|V|Prisoner number one.
+292.5|V|Rust.
