@@ -1,0 +1,28 @@
+import {c,createCanvas,use,cameraAt,loc,end,poly,rect,star,grad,glow,ink,cream,gold,mint,hot,label,line} from './ink.js'
+import {actor} from './rig.js'
+import {stage,flecks} from './world.js'
+import fs from 'node:fs'
+let cv=createCanvas(1920,1080)
+use(cv.getContext('2d'));c.scale(1.5,1.5)
+cameraAt(0,1.87,6,0,1.87,0,-.045,24)
+stage(95)
+rect(0,0,1280,720,'#0e0a26aa')
+glow(1030,210,455,'#ed1d42',.97)
+glow(300,162,454,'#3873ec',.92)
+actor('W',87.5,{x:1.55,y:-.67,z:-1.6,dir:-1,swing:2.4,tilt:.06})
+rect(0,0,1280,720,grad(0,0,0,700,'#1214300a','#12143044','#09092aee'))
+glow(699,374,341,'#15c2dc',.83)
+actor('V',162.75,{x:.12,y:-.54,z:1.2,dir:1,tilt:.07,angry:.76,wind:.56,swing:1.21,lift:.41,reach:.46})
+glow(306,355,452,'#ff4534',.66)
+actor('R',208,{x:-.89,y:.179,z:1.88,dir:1,tilt:.12,lean:.05,swing:1.73,lift:.12,angry:.8})
+flecks(84,true)
+rect(0,300,1280,420,grad(0,300,0,720,'#09082200','#0a071e46','#040619e6'))
+loc(371,584,-.05,.935)
+label('LEVEL',-47,-24,145,grad(0,-100,0,35,'#ffffe5','#ffdf99','#e58950'),'Noto Serif Display','center',-7,ink)
+label('1',212,-21,216,grad(0,-125,0,70,'#fff5b4','#ff762b','#d9204b'),'Noto Serif Display','center',0,ink)
+rect(-325,50,656,57,'#0c0b21f7');line([[-325,50],[331,50]],gold,2.4)
+label('THE FORGOTTEN BOSS',4,78,32,cream,'Noto Sans','center',7)
+star(-304,78,13,gold);star(310,78,13,gold);end()
+loc(1146,43);poly([[-102,-44],[134,-44],[134,39],[-125,39]],'#131028ec')
+label('EP. 01',0,0,39,cream,'Noto Sans','center',4);end()
+fs.writeFileSync('film/Thumbnail.jpg',cv.toBuffer('image/jpeg',96))

@@ -50,7 +50,7 @@
 216.1|V|Rust, that's the thinnest part of the bridge.
 220.2|R|I know. I'm the one who sweeps it.
 224.3|V|Hey, big guy! You wanted the champion?
-228.2|V|Here I am!
+228.45|V|Here I am!
 235.4|W|One final stroke.
 239.0|V|Now!
 241.0|R|Let's see if I remember this right.

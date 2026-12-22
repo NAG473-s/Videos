@@ -1,0 +1,275 @@
+1
+00:00:01,000 --> 00:00:02,566
+My name is Rust.
+
+2
+00:00:03,700 --> 00:00:07,184
+I guard the first floor of the deepest
+dungeon in the world.
+
+3
+00:00:09,100 --> 00:00:12,437
+And this morning, I lost a duel to a
+wooden spoon.
+
+4
+00:00:16,700 --> 00:00:20,550
+That's ninety-eight thousand, four
+hundred and twelve defeats.
+
+5
+00:00:22,200 --> 00:00:23,635
+Still level one.
+
+6
+00:00:25,000 --> 00:00:26,761
+The spoon was enchanted.
+
+7
+00:00:28,200 --> 00:00:29,250
+Probably.
+
+8
+00:00:37,400 --> 00:00:40,141
+For three hundred years, I've stood on
+this bridge.
+
+9
+00:00:42,000 --> 00:00:45,283
+You beat me, you get a key. The stairs
+open.
+
+10
+00:00:46,700 --> 00:00:48,313
+Everybody goes down.
+
+11
+00:00:50,100 --> 00:00:52,478
+Nobody ever comes running back up.
+
+12
+00:00:57,000 --> 00:00:58,800
+Get away from the stairs!
+
+13
+00:01:02,600 --> 00:01:03,700
+Lady Vale?
+
+14
+00:01:05,000 --> 00:01:06,769
+They put your face on the money.
+
+15
+00:01:08,200 --> 00:01:09,765
+Can you still fight?
+
+16
+00:01:10,500 --> 00:01:13,667
+Depends. Are you carrying any cutlery?
+
+17
+00:01:14,600 --> 00:01:19,120
+Rust. Please. I need you to protect
+me.
+
+18
+00:01:21,500 --> 00:01:22,550
+From what?
+
+19
+00:01:27,300 --> 00:01:31,861
+Champion. Return to the final floor.
+
+20
+00:01:33,500 --> 00:01:35,802
+You brought the Warden all the way up
+here?
+
+21
+00:01:37,100 --> 00:01:40,123
+He was right behind me for a hundred
+flights.
+
+22
+00:01:41,100 --> 00:01:43,262
+I was hoping he'd get tired.
+
+23
+00:01:44,100 --> 00:01:45,490
+He doesn't have lungs.
+
+24
+00:01:46,600 --> 00:01:49,197
+Neither do you. Come on!
+
+25
+00:01:51,000 --> 00:01:52,423
+Watch his sword.
+
+26
+00:01:59,000 --> 00:02:03,425
+Every time that bell rings, he copies
+my last sword technique.
+
+27
+00:02:04,400 --> 00:02:08,414
+Twice the force. Exactly the same
+direction.
+
+28
+00:02:09,500 --> 00:02:11,230
+So we drop our swords.
+
+29
+00:02:12,100 --> 00:02:15,134
+Then he walks over here and steps on
+us.
+
+30
+00:02:17,100 --> 00:02:19,388
+The gate will close.
+
+31
+00:02:22,100 --> 00:02:26,638
+See that white line? Get across it.
+You'll be safe.
+
+32
+00:02:27,300 --> 00:02:29,822
+You can't cross with me, can you?
+
+33
+00:02:31,800 --> 00:02:34,284
+Well, somebody has to be here
+tomorrow.
+
+34
+00:02:35,800 --> 00:02:38,011
+The kid with the spoon has a sister.
+
+35
+00:02:41,000 --> 00:02:43,387
+You remember everyone who beats you?
+
+36
+00:02:45,000 --> 00:02:47,992
+My bones do. Every last move.
+
+37
+00:02:49,000 --> 00:02:50,206
+Even yours.
+
+38
+00:02:53,000 --> 00:02:56,838
+I was twelve. That was my first sword.
+
+39
+00:02:57,400 --> 00:02:59,117
+It was twice your size.
+
+40
+00:03:00,400 --> 00:03:02,235
+I couldn't even lift it.
+
+41
+00:03:03,100 --> 00:03:06,309
+So you drove it straight down, into a
+crack in the stone.
+
+42
+00:03:09,400 --> 00:03:13,142
+The tile flipped up. My head went over
+the railing.
+
+43
+00:03:14,000 --> 00:03:15,862
+I climbed down to get it.
+
+44
+00:03:17,500 --> 00:03:19,448
+You were the only one who ever did.
+
+45
+00:03:24,200 --> 00:03:26,318
+Wait. That crack.
+
+46
+00:03:27,600 --> 00:03:30,092
+How many bells until the gate shuts?
+
+47
+00:03:30,600 --> 00:03:31,650
+One.
+
+48
+00:03:32,400 --> 00:03:34,321
+I need him on the middle tile.
+
+49
+00:03:36,100 --> 00:03:39,221
+Rust, that's the thinnest part of the
+bridge.
+
+50
+00:03:40,200 --> 00:03:42,925
+I know. I'm the one who sweeps it.
+
+51
+00:03:44,300 --> 00:03:48,243
+Hey, big guy! You wanted the champion?
+
+52
+00:03:48,450 --> 00:03:49,914
+Here I am!
+
+53
+00:03:55,400 --> 00:03:57,665
+One final stroke.
+
+54
+00:03:59,000 --> 00:04:00,050
+Now!
+
+55
+00:04:01,000 --> 00:04:02,983
+Let's see if I remember this right.
+
+56
+00:04:09,600 --> 00:04:10,801
+Straight down.
+
+57
+00:04:15,300 --> 00:04:16,695
+Twice the force.
+
+58
+00:04:24,400 --> 00:04:25,450
+Rust!
+
+59
+00:04:29,400 --> 00:04:30,588
+You came back.
+
+60
+00:04:32,400 --> 00:04:35,714
+I told you. I always get the head.
+
+61
+00:04:38,300 --> 00:04:39,774
+Three hundred years.
+
+62
+00:04:41,000 --> 00:04:42,187
+My first win.
+
+63
+00:04:44,700 --> 00:04:48,133
+Rust? There's writing under your tile.
+
+64
+00:04:49,100 --> 00:04:50,833
+Prisoner number one.
+
+65
+00:04:52,500 --> 00:04:53,550
+Rust.
