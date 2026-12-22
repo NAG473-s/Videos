@@ -43,9 +43,24 @@ def verify_picture():
     out=subprocess.check_output(['ffmpeg','-xerror','-v','error','-threads','3','-i',str(film),'-filter_threads','1','-vf','scale=80:45:flags=fast_bilinear,format=gray','-pix_fmt','gray','-f','rawvideo','-'])
     frames=np.frombuffer(out,dtype=np.uint8).reshape((14400,-1))
     blanks=np.flatnonzero(frames.std(axis=1)<4)
-    assert not any(.7<i/24<598.9 for i in blanks),blanks
+    # Two short ivory dissolves bracket Vale's memory in film.js. Check that
+    # low-contrast frames there really are bright, and that both shots return.
+    for i in blanks:
+        t=i/24
+        if t < .7 or t >= 598.9:
+            continue
+        assert min(abs(t-396.65),abs(t-425.8))<.2 and frames[i].mean()>215,(i,frames[i].mean())
+    for second in [396.65,425.8]:
+        center=round(second*24)
+        assert frames[center-2:center+3].mean(axis=1).max()>235
+        assert min(frames[center-18].std(),frames[center+18].std())>20
+        assert 0<sum(abs(blanks/24-second)<.2)<=8
+    print('Low-contrast frames verified against intro, memory dissolves and final fade.')
     change=np.abs(np.diff(frames[::2].astype(float),axis=0)).mean(axis=1)
-    assert min(np.convolve(change,np.ones(24),mode='valid'))>1.
+    # A held drawing is expected for two frames. No two-second window
+    # inside a shot should become a single unchanged decoded picture.
+    activity=np.convolve(change,np.ones(24),mode='valid')
+    assert min(activity)>1.0,('Frozen picture',np.argmin(activity)/12)
     print('Full picture decode OK. No blank or frozen scene.')
     # Check that the AAC master and the source mix have the same timing.
     wav=subprocess.check_output(['ffmpeg','-v','error','-i',str(film),'-map','0:a','-ac','1','-ar','24000','-f','f32le','-'])
