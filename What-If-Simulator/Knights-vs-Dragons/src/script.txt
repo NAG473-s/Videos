@@ -1,0 +1,116 @@
+# The crossing
+0.45|N|One knight. Six dragons. And a bell just out of reach.
+5.7|C|Run! I'll keep them looking at me.
+9.5|N|He started the night with nine hundred and ninety-nine friends.
+14.7|N|Let's rewind.
+18.2|N|I put a thousand knights in a valley with ten river dragons.
+23.6|N|All it takes to win is one pair of boots across that line.
+28.9|C|When you hear the bell, we all get to go home.
+34|N|I gave Captain Rowan three tries.
+37.7|N|The catch? Every time he tries again, the dragons get back up too.
+44|N|See that little notch on the other side of the water?
+48.4|N|That's the finish. One hundred and fifty meters from the back rank.
+54.1|N|Five meters on either side of a fire strike, you're out.
+59.7|N|Watch how long that circle hangs in the grass.
+64.1|N|Once a dragon lets go, the fire can't turn.
+68.6|C|Two hundred crossbows. Keep the rest moving.
+73.1|N|Every sixth second, the archers get another shot.
+77.8|N|Sixteen good hits will bring down a dragon.
+82.1|N|So here's my bet. Stay close, shoot together, punch straight through the middle.
+88|C|Close ranks!
+# Trial 1
+91|N|Round one. The shield wall.
+95.3|N|Forty across, twenty-five deep. Look how little room that leaves between helmets.
+102|C|Eyes up. Wait for them to come to us.
+106.8|N|There. The first volley.
+110.1|N|That one in the middle just took sixteen hits before the first fire even landed.
+117.5|N|Now watch the fifth dragon. The one flying low.
+122|N|It's aiming right behind the front line.
+127.8|C|Break left!
+131.5|N|Sixty-six knights. In one strike.
+136|N|And the men behind them are still running into the fire.
+140.7|N|Two dragons are down. That sounds pretty good.
+145|N|Until you count how many shields are missing.
+150|N|Twenty seconds in, we've already lost more than half the army.
+156.1|C|Keep the standard up. Let them see where to go.
+161.7|N|The knights in red are pulling away from the back row.
+167.2|N|A little difference in speed makes a big difference over this distance.
+173|N|The next wave is about to catch the slow ones.
+178|N|Here's a problem I didn't see coming.
+182|N|The fewer targets we give them, the more dragons aim at the same patch of ground.
+189|N|Six are still flying. We've got twenty-eight people left.
+195.8|C|Stay off the road. Go!
+200.8|N|Twenty. Now watch the center.
+205.4|N|Six.
+209.2|N|One.
+211.6|C|Come on.
+215.6|N|Oh, that hurts.
+219|N|Less than four meters short.
+# Trial 2
+223.6|N|I'm giving them the same valley again. This time we're going to use all of it.
+230|C|Five companies! Two hundred to a flag.
+235|N|The speed stays the same. The bows stay the same.
+239.5|N|The only change is the gap between each group.
+244.6|N|If you had to pick a lane, which one would you run in?
+250|N|I've got my eye on the middle. Number three.
+255|C|Hold your lanes!
+259.5|N|Well, that's a terrible start.
+262.7|N|Ten seconds in, and we're actually doing worse than the shield wall.
+269|N|All ten dragons are still up. Our arrows are going everywhere.
+275.6|N|But look where the edge of that fire lands.
+280|N|Empty grass. The next company is just out of reach.
+285|N|This is where the two runs start to peel apart.
+289.7|N|At thirty seconds, the wall had two hundred and twenty-nine left.
+295|N|We've got two hundred and ninety-one.
+299.3|C|Fifth company, take the riverbank!
+303.3|N|Number five still has a whole little army out there.
+308|N|And the dragons on the other side are too far away to stop them.
+313|N|Except it's a runner in lane four who's out in front.
+318|C|Go on! Ring it!
+324|N|One hundred and five are still standing.
+328.5|N|Ninety-three of them are in lane five. My pick? Two.
+# Trial 3
+334.2|N|So we've won. But can we get more of them home?
+339|C|I need two marks in the sky. One for each side.
+344.4|N|For the last run, I'm changing one order.
+349|N|Until now, each archer aimed at the closest dragon in range.
+354.6|N|Now each half of the field gets a priority target.
+359|N|If it's too far away, work down the list.
+363.5|N|Same ten dragons, same five lanes. Ready?
+368|C|Loose!
+371|N|Some of those shots are going a very long way.
+375.6|N|We aim ahead by measuring how fast the dragon was moving.
+381|N|That's fine until it turns.
+384.8|N|By the time the bolt gets there, the head can be several meters away.
+391|C|Again! Same mark!
+395|N|Two down, a quarter of a second apart.
+400|N|This early in the last run, we hadn't dropped a single one.
+405.1|N|For the moment, it looks brilliant.
+409.3|N|But at thirty seconds, we're five knights behind.
+414|N|I almost called it right there. Then the next volley arrived.
+419.4|N|Two more dragons fall together.
+423.1|N|Look at all the little lights still moving near the river.
+428.1|C|Keep moving! Don't wait for the next shot!
+433|N|Three dragons left. The same number that finished round two.
+438.4|N|Last patch of fire. Five more lights go out.
+442.9|N|And there's the bell.
+446|N|One hundred and forty-five knights are still on their feet.
+# Aftermath
+451.3|N|That leaves us with a strange result.
+455|N|Our archers fired seven hundred and forty-six bolts. Only a hundred and seventeen hit.
+462.3|N|The other five-lane team landed thirty-one more hits.
+467.2|N|Yet these guys saved forty more people.
+471.4|N|A dragon with one hit left can still burn a whole company.
+476.8|N|Taking one out early can buy a lot of empty sky.
+482|N|But did we just get lucky?
+485.6|N|I ran each plan thirty more times, changing aim and target selection.
+492.3|N|Remember that poor guy who almost made it all alone?
+497.2|N|His shield wall won twenty-nine of those thirty rematches.
+502.5|N|We watched a remarkably unlucky first run.
+506.4|N|Both five-lane plans crossed every time.
+511|N|On average, the wall kept a hundred and thirteen knights in the fight.
+516.5|N|Splitting up brought that to two hundred and six.
+521.1|N|Calling targets brought it to two hundred and twenty-one.
+526.2|C|Next time, I'm taking the riverbank.
+530.4|N|What if the dragons learned to aim together too?
+535|N|Would you still split up?

@@ -1,0 +1,8 @@
+0.25|N|You have a thousand knights. Pick a formation.
+4.2|N|One shield wall, or five narrow lanes?
+8.4|N|Ten dragons are coming. Lock it in.
+12|C|Move!
+14|N|At ten seconds, the wall is ahead.
+18|N|At thirty, the lanes have sixty-two more knights.
+22.6|N|See that gap? The fire can't jump it.
+26.1|N|Which lane would you run in?

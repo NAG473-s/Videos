@@ -1,0 +1,33 @@
+1
+00:00:00,250 --> 00:00:04,120
+You have a thousand knights. Pick a
+formation.
+
+2
+00:00:04,200 --> 00:00:07,401
+One shield wall, or five narrow lanes?
+
+3
+00:00:08,400 --> 00:00:11,812
+Ten dragons are coming. Lock it in.
+
+4
+00:00:12,000 --> 00:00:13,050
+Move!
+
+5
+00:00:14,000 --> 00:00:16,472
+At ten seconds, the wall is ahead.
+
+6
+00:00:18,000 --> 00:00:21,207
+At thirty, the lanes have sixty-two
+more knights.
+
+7
+00:00:22,600 --> 00:00:26,020
+See that gap? The fire can't jump it.
+
+8
+00:00:26,100 --> 00:00:28,340
+Which lane would you run in?

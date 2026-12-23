@@ -1,0 +1,8 @@
+0.24|N|How many knights can one dragon hit?
+3.5|N|Twenty? Forty? Or more than sixty?
+7.3|C|Close ranks!
+9.3|N|That was probably a mistake.
+12.4|N|The fire reaches five meters in every direction.
+16.8|N|And they're packed shoulder to shoulder.
+20.8|C|Break left!
+23.5|N|Sixty-six. One hit. Would you still hold the line?

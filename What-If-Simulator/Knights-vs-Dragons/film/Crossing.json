@@ -1,0 +1,17 @@
+{
+  "title": "1,000 Knights vs 10 Dragons – Can One Reach the Bell?",
+  "description": "One knight is three meters from the bell. Six dragons are still in the air. How did we get here?\n\nCaptain Rowan gets three attempts to bring an army across the river. Choose your plan before the first volley. Keep a thousand shields together, split into five companies, or give the crossbows a shared target?\n\n00:00 The last runner\n00:47 Rules of the crossing\n01:30 The shield wall\n03:43 Five companies\n05:34 One target on each side\n07:30 The shots we missed\n08:05 Ninety rematches\n\nWhat If Simulator is an original animated fantasy experiment. The three battles and 90 rematches use a custom simulation with a five-meter fire radius, 200 crossbows and 16 hits per dragon. The results depend on those rules. The art and score were created in code with Three.js, Canvas and synthesized instruments. English voices by KittenTTS.\n\nWhich rule would you change for the next run?",
+  "categoryId": "1",
+  "tags": [
+    "What If Simulator",
+    "NAG",
+    "1000 knights vs 10 dragons",
+    "battle simulator",
+    "dragon battle",
+    "knights vs dragons",
+    "tactics",
+    "animation"
+  ],
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en"
+}
