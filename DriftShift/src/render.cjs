@@ -34,7 +34,11 @@ fs.mkdirSync(dir, { recursive: true });
   });
   try {
     const pg = await browser.newPage();
-    pg.on('pageerror', (e) => console.error(e));
+    let pageError;
+    pg.on('pageerror', (e) => {
+      pageError = e;
+      console.error(e);
+    });
     pg.on('console', (m) => {
       if (!m.text().includes('ReadPixels')) console.log(m.text());
     });
@@ -54,6 +58,7 @@ fs.mkdirSync(dir, { recursive: true });
         dir + '/' + (seq ? String(Math.round(t * fps)).padStart(5, '0') : 'shot' + String(t)) + '.jpg';
       if (seq && fs.existsSync(out)) continue;
       const encoded = await pg.evaluate((t) => window.take(t), t);
+      if (pageError) throw pageError;
       fs.writeFileSync(out, Buffer.from(encoded.split(',')[1], 'base64'));
       if (++n % 48 === 0)
         console.log(t.toFixed(2), n, 'frames', ((n * 1000) / (Date.now() - st)).toFixed(2), 'fps');

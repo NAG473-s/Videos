@@ -1,0 +1,14 @@
+[
+  ["listen", "Remember my horn.", 1.09],
+  ["hide", "This ghost hid my car in a Christmas present.", 1.11],
+  ["which", "Which one sounds right?", 1.08],
+  ["red", "Red.", 1.00],
+  ["green", "Green.", 1.00],
+  ["blue", "Blue.", 1.00],
+  ["pick", "Lock in your pick!", 1.05],
+  ["yes", "Green!", 1.00],
+  ["pattern", "Two short honks, then a long one.", 1.10],
+  ["size", "Why is my car so tiny?", 1.00],
+  ["wait", "Wait. It's moving!", 1.04],
+  ["remote", "He turned my steering wheel into a remote!", 1.08]
+]
