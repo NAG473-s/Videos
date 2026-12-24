@@ -1,0 +1,15 @@
+[
+  ["teeth", "Two tracks end in teeth.", 1.06],
+  ["star", "One gets the star.", 1.06],
+  ["remote", "That ghost still has my remote!", 1.03],
+  ["which", "Which track saves my car?", 1.05],
+  ["lanes", "A, B, or C?", 1.02],
+  ["trace", "Trace it backwards.", 1.00],
+  ["choose", "I pick track A!", 1.04],
+  ["over", "Over!", 0.97],
+  ["under", "Under!", 0.97],
+  ["again", "Over again!", 1.05],
+  ["got", "Yes! I got the star!", 1.05],
+  ["hook", "Wait. What's that hook for?", 1.06],
+  ["tree", "He hung me on his Christmas tree!", 1.03]
+]

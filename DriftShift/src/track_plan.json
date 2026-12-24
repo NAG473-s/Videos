@@ -1,0 +1,13 @@
+{
+  "spacing": 3.05,
+  "span": 3.5,
+  "bridges": [
+    {"lanes": [0, 1], "above": 0},
+    {"lanes": [1, 2], "above": 2},
+    {"lanes": [0, 1], "above": 1},
+    {"lanes": [1, 2], "above": 2}
+  ],
+  "starLane": 1,
+  "launch": 14.15,
+  "finish": 19.22
+}

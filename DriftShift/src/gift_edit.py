@@ -27,20 +27,12 @@ cues = {
 }
 
 
-def jingle(at, gain, pan):
-    """Three small metal bells ringing at slightly different times."""
-    t = e.timeline(0.25)
-    for i, f in enumerate((2374, 2791, 3523)):
-        y = e.sine(f, t) + 0.5 * e.sine(1.639 * f, t) + 3 * e.noise(0.25, 6700, 13000)
-        e.add(at + 0.026 * i, e.fade(y * np.exp(-25 * t), 0.002), gain, pan, 2)
-
-
 def music():
     # A rising celesta figure introduces the car. Leave space for the horn.
     for i, k in enumerate([74, 78, 81, 86, 83, 81]):
         e.note(0.015 + i * 0.168, k, 0.61, 0.053, "key", (-1) ** i * 0.29)
     e.note(0, 38, 1.14, 0.071, "bass")
-    jingle(0.029, 0.022, -0.36)
+    e.jingle(0.029, 0.022, -0.36)
     # Each gift lands on a note in the same chord.
     for i, k in enumerate((71, 74, 78, 81, 79, 78, 74, 69)):
         at = 2.61 + i * 0.48
@@ -51,7 +43,7 @@ def music():
             e.drums(at, "snare", 0.062)
         e.note(at + 0.142, k, 0.553, 0.06, "key", 0.33 * (-1) ** i)
         e.note(at + 0.24, k - 12, 0.351, 0.046, "stabs")
-        jingle(at + 0.228, 0.016, 0.549 * (-1) ** i)
+        e.jingle(at + 0.228, 0.016, 0.549 * (-1) ** i)
     # Identical musical lead-ins, with silence behind all three samples.
     for at, name, _ in horns[1:4]:
         for k in (47, 54, 62):
@@ -85,7 +77,7 @@ def music():
             e.note(at + 0.493, bass + 7, 0.258, 0.052, "bass")
         e.note(at, k, 0.442, 0.057, "key", (-1) ** i * 0.274)
         e.note(at + 0.233, k - 12, 0.224, 0.049, "stabs")
-        jingle(at + 0.217, 0.017, (-1) ** i * 0.49)
+        e.jingle(at + 0.217, 0.017, (-1) ** i * 0.49)
     for n in (50, 57, 62, 66, 74):
         e.note(26.477, n, 0.51, 0.061, "lead")
 
@@ -149,7 +141,7 @@ def sound():
     e.skid(25.59, 0.827, 0.096)
     e.swoosh(26.248, 0.382, 0.181)
     e.bell(26.51, 86, 0.088)
-    jingle(26.534, 0.032, 0.33)
+    e.jingle(26.534, 0.032, 0.33)
     e.master(e.build / "gifts.wav")
 
 

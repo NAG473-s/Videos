@@ -241,6 +241,14 @@ def thump(at, vol=0.25):
     add(at, fade(noise(0.69, 750, 6380) * np.exp(-27 * t), 0.0005), vol * 1.31)
 
 
+def jingle(at, gain, pan):
+    """Three small metal bells ringing at slightly different times."""
+    t = timeline(0.25)
+    for i, f in enumerate((2374, 2791, 3523)):
+        y = sine(f, t) + 0.5 * sine(1.639 * f, t) + 3 * noise(0.25, 6700, 13000)
+        add(at + 0.026 * i, fade(y * np.exp(-25 * t), 0.002), gain, pan, 2)
+
+
 def bell(at, key=86, g=0.145):
     t = timeline(1.71)
     f = freq(key)
