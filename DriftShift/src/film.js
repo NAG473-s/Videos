@@ -1,3 +1,4 @@
+import { createSnow } from './snow.js';
 import { createTracks } from './tracks.js';
 import * as T from 'three';
 import { createGifts } from './gifts.js';
@@ -8,7 +9,7 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 const params = new URLSearchParams(location.search),
   mode = params.get('mode'),
-  portrait = ['short', 'bells', 'cars', 'gifts', 'tracks'].includes(mode),
+  portrait = ['short', 'bells', 'cars', 'gifts', 'tracks', 'snow'].includes(mode),
   size = Number(params.get('size') || 1280);
 const w = portrait ? Math.round((size * 9) / 16) : size,
   h = portrait ? size : Math.round((size * 9) / 16);
@@ -1403,7 +1404,13 @@ function cover(which) {
   return cv.toDataURL('image/jpeg', 0.962);
 }
 if (mode === 'cover') window.take = cover;
-const setup = { bells: createBellGame, cars: createRace, gifts: createGifts, tracks: createTracks }[mode];
+const setup = {
+  bells: createBellGame,
+  cars: createRace,
+  gifts: createGifts,
+  tracks: createTracks,
+  snow: createSnow,
+}[mode];
 if (setup) {
   const shot = setup({
     rally,

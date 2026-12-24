@@ -22,8 +22,11 @@ function encode_film() {
 case "$1" in
   wide) encode_film wide 1680 Drift-Shift ;;
   short) encode_film short 702 Drift-Shift-Short ;;
-  bells|cars|gifts|tracks)
-    if [ "$1" = "tracks" ]; then
+  bells|cars|gifts|tracks|snow)
+    if [ "$1" = "snow" ]; then
+      folder=Floor-06/
+      name=Snow-Car
+    elif [ "$1" = "tracks" ]; then
       folder=Floor-05/
       name=Star-Track
     elif [ "$1" = "gifts" ]; then
