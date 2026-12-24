@@ -1,0 +1,6 @@
+0|N|Would you split up in a zombie apocalypse?
+5|N|One gate saved twenty-five people. Would three gates save seventy-five?
+10|C|Side teams, go! Keep those lanes clear.
+15|N|Same horde. Same hundred runners. Watch the counter.
+20|N|Sixty-one get out. We saved thirty-six more people.
+25|N|But that guy in yellow? First one caught, both times.

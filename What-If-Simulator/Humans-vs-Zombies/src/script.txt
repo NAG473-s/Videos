@@ -1,0 +1,108 @@
+0|N|There are a hundred seats on the last ferry out.
+5|N|And there's one yellow jacket I can't find on board.
+10|C|Check the upper deck. He'll be wearing number one hundred.
+15|N|Somewhere back on this pier, we lost a guy called Kit.
+20|N|The strange part? We barely missed our chance to save him.
+25|N|Let's wind it back.
+30|N|One hundred humans. A hundred and twenty zombies. Sixty seconds to get out.
+35|N|You're in charge of the harbor. How many people could you save?
+40|N|Everyone starts in this square, ten rows of ten.
+45|N|The fastest runners get a head start just by being up front.
+50|N|Kit starts in the back corner. He's also our slowest runner.
+55|C|Yellow jacket, stay where I can see you.
+60|N|Now look past him. Every zombie chases the nearest person still playing.
+65|N|Get tagged once and you're out. Nobody comes back as a zombie.
+70|N|There's a car alarm down by the water. We get to use it once.
+75|N|For twelve seconds, every zombie ignores the runners and follows that sound.
+80|N|But first I want to know what happens if we just run.
+85|C|Center gate only. On my mark. Go!
+90|N|Take a look at the front row. They're already pulling away.
+95|N|Everyone's aiming for the same tiny strip of blue paint.
+100|N|From up here the crowd looks like the tip of an arrow.
+105|N|But look at the other end. See that patch of yellow?
+110|C|Kit, behind you! Cut across!
+115|N|Too late. Sixteen point three seconds in, and Kit's our first tag.
+120|N|The others keep going. There's finally somebody at the gate.
+125|N|Our first passenger boards just shy of twenty-four seconds.
+130|N|Here's the catch. It takes half a second to scan a ticket.
+135|N|Count along with that little light. Two people every second.
+140|N|The runners keep arriving much faster than that.
+145|N|Seventeen on board. And now the horde can reach the line.
+150|C|Close the ramp! Close it!
+155|N|Twenty-five made it. Seventy-five got caught.
+160|N|And the boat still had twenty-four seconds left to wait.
+165|N|Give it an extra minute and you still only save twenty-five.
+170|N|The people we need to save aren't in the line anymore.
+175|C|Open both side gates. I'll take the center.
+180|N|Okay, pick a lane. Thirty people on each side, forty in the middle.
+185|N|Same runners, same starting positions. We're changing where they go.
+190|N|Those outside groups barely have to turn to reach their gates.
+195|N|And now we can scan six tickets a second.
+200|N|So here's my bet. Triple the gates, triple the survivors. Seventy-five.
+205|C|Side teams, go! Keep those lanes clear.
+210|N|Look at Kit. His gate is almost straight ahead.
+215|N|That's good for Kit. Unfortunately, it's also good for the zombie behind him.
+220|N|Same tag. Right down to the tenth of a second.
+225|N|Now watch the blue counter. We're about to see the difference.
+230|N|Twenty-one on board already. The first run had nine at this point.
+235|N|Forty-five. We've almost doubled the old score, and they're still moving!
+240|C|Left side, they're at your gate!
+245|N|Sixty-one. We got thirty-six more people out, but I lost that bet.
+250|N|Ticket capacity doesn't help before anybody gets there.
+255|N|The first ticket still takes over twenty-three seconds to show up.
+260|N|We've done everything we can at the front. How about the back?
+265|C|I've got a car alarm on the seawall. Stand by.
+270|N|Here's a terrible idea for a zombie apocalypse. Make a lot of noise.
+275|N|We're keeping all three gates. The alarm is on the far side.
+280|N|Wait until the front of the pack is well past the car.
+285|N|That way, the fastest zombies have to double back.
+290|N|The longer we wait, the farther they'll have to go.
+295|C|Hold it. Just a little longer.
+300|N|Eighteen seconds. Hit it!
+305|N|Look at them turn! Even the ones right behind the crowd.
+310|N|Twelve seconds of noise. That's enough to get our first passengers aboard.
+315|N|Notice where the horde is collecting. They're practically on top of each other.
+320|C|Alarm's gone quiet. They're coming back!
+325|N|But the chase starts again all the way back at that car.
+330|N|Ninety tickets scanned. Ten seats left.
+335|N|Ninety-seven. Ninety-eight. Ninety-nine.
+340|C|Stop the count. Where's the yellow jacket?
+345|N|There. We lost Kit before we even switched the alarm on.
+350|N|We gave ninety-nine people the easiest run of their lives.
+355|N|And the one guy who needed a distraction never heard it.
+360|C|Reset. This time, give him the alarm right away.
+365|N|All right. Five seconds in, the siren goes off.
+370|N|Kit's got a whole pier to himself. Look at that gap.
+375|N|Except there's a problem over by the seawall.
+380|N|When we called the zombies over, most were still behind the car.
+385|N|We just told them to run in the same direction as us.
+390|N|The left gate is overrun. The middle's going too.
+395|C|Yellow jacket's aboard! How many are we missing?
+400|N|Eleven. We saved Kit and lost eleven other people.
+405|N|So when's the last possible moment we can ring that alarm safely?
+410|N|Kit gets tagged at sixteen point three. Let's give him a second to spare.
+415|C|Fifteen seconds. Nobody touches that switch until I say so.
+420|N|Same ten rows. Same car. This is our last run.
+425|N|This time, just watch the space behind Kit.
+430|N|It's down to a couple of strides.
+435|C|Now! Sound it now!
+440|N|For the first time, they're all running away from him.
+445|N|The front gates are finally filling up. Kit's still in the open.
+450|N|The alarm runs out. We're on our own.
+455|N|Sixty-nine aboard, and no one's been tagged.
+460|C|Kit, you're clear! One more in the middle!
+465|N|Number ninety-four takes the last seat. We actually got everybody out.
+470|N|But we know where every zombie starts. Did we just get lucky?
+475|N|I ran thirty new races for each plan. A hundred and fifty in all.
+480|N|Each race shuffled the zombies and changed how fast nearly everybody ran.
+485|N|I kept Kit slow, and gave each plan the same thirty crowds.
+490|N|One gate averaged about twenty-five. Three gates averaged sixty-five.
+495|N|Setting the alarm early saved about ninety people per run.
+500|N|Our eighteen-second alarm saved everybody in twelve out of thirty races.
+505|N|And fifteen seconds? Twenty-nine perfect rescues. One person short on the other run.
+510|N|That's the part I keep thinking about. Look at these two scores.
+515|N|On average, there's less than one passenger between them.
+520|N|But if you're the one in the yellow jacket, that's the whole game.
+525|C|All tickets accounted for. Take us home.
+530|N|Next time, what if the zombies could ignore the alarm?
+535|N|Would you give Kit a head start, or put him in the middle?

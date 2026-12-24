@@ -1,0 +1,6 @@
+0|N|A hundred people. A hundred and twenty zombies. One gate.
+5|N|The runners have a head start. How many get on that boat?
+10|C|Center gate only. On my mark. Go!
+15|N|One ticket takes half a second. Look at that line.
+20|N|The zombies catch up before the scanner does.
+25|N|Just twenty-five make it. Would you open more gates?

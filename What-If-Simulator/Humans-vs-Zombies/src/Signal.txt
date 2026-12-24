@@ -1,0 +1,6 @@
+0|C|Stop the count. Where's the yellow jacket?
+5|N|This car alarm saved ninety-nine people from a zombie horde.
+10|N|We sounded it at eighteen seconds. Kit got caught at sixteen.
+15|N|So this time, we hit it three seconds earlier.
+20|C|Now! Sound it now!
+25|N|Kit made it. And so did everybody else.
