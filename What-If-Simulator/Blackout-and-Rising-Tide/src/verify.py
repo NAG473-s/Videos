@@ -13,22 +13,32 @@ def validate(name):
     length = 540 if name in ("Blackout","Island") else 30
     assert movie.stat().st_size < 100*1024*1024
     meta = json.loads(sp.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",movie]))
-    video,audio,sub = meta["streams"]
+    video,audio,*subs = meta["streams"]
     assert video["codec_name"]=="h264" and video["pix_fmt"]=="yuv420p"
     assert (video["width"],video["height"])==((1920,1080) if length==540 else (1080,1920))
     assert video["avg_frame_rate"]=="24/1" and int(video["nb_frames"])==length*24
     assert audio["codec_name"]=="aac" and audio["channels"]==2
     assert abs(float(audio["duration"])-length)<.05
-    assert audio["tags"]["language"]==sub["tags"]["language"]=="eng" and sub["codec_name"]=="mov_text"
+    assert audio["tags"]["language"]=="eng"
+    if length==540:
+        assert len(subs)==1, name
+    elif name not in ("Start", "Middle", "Pass"):
+        assert not subs, "New Shorts must contain only picture and audio"
+    # The three previously uploaded Shorts may retain their original track in Git.
+    if subs:
+        sub, = subs
+        assert sub["tags"]["language"]=="eng" and sub["codec_name"]=="mov_text"
     assert meta["format"]["tags"]["title"]==json.loads(base.with_suffix(".json").read_text())["title"]
     run=["ffmpeg","-v","error","-xerror","-threads","3","-i",movie,"-filter_threads","1"]
     supplied=base.with_suffix(".en.srt").read_text()
-    embedded=sp.check_output(run+["-map","0:s","-f","srt","-"]).decode()
     def cues(s):
         return [(times," ".join(txt.split())) for times,txt in
                 re.findall(r"^([0-9:,]+ --> [0-9:,]+)\s*\n(.*?)(?:\n\s*\n|\Z)",s,flags=re.S|re.M)]
     original=cues(supplied)
-    assert original==cues(embedded) and original, name
+    assert original, name
+    if subs:
+        embedded=sp.check_output(run+["-map","0:s","-f","srt","-"]).decode()
+        assert original==cues(embedded), name
     script=Path("src",name+".txt").read_text()
     assert [s for _,s in original]==[l.split("|")[2] for l in script.splitlines() if "|" in l]
     data=sp.check_output(run+["-map","0:v","-vf","scale=80:45:flags=fast_bilinear,format=gray","-f","rawvideo","-"])

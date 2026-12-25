@@ -46,7 +46,7 @@ The wooden route takes 70 metres and admits one runner every 0.6 seconds. It clo
 
 The engines use fixed 100 ms steps. The main seeds are 7 and 19. In both comparisons seeds 100 through 129 are matched across all five plans. Averages are calculated before rounding. Camera shots use replays, compression and pauses. The fleet and character cutaways illustrate the story. The counters and maps follow the simulation. The runner highlighted in yellow on the pier appears as a yellow marker on the route diagrams.
 
-Both narrations, Mara's radio takes, the original music and the sound effects were produced with Sound. Each master includes its approved stereo mix and a selectable English subtitle track. Short captions are also visible in the picture. The private Sound recording sessions stay outside Git. The repository build retains the master mixes and the measured mouth motion.
+Both narrations, Mara's radio takes, the original music and the sound effects were produced with Sound. The two feature films include selectable English subtitles. Shorts show the full English captions in the picture. New Short masters contain only video and stereo sound. Keep their English SRT files in Git for review and reuse. The archived Start, Middle and Pass masters retain their original subtitle streams. The private Sound recording sessions stay outside Git. The repository build retains the master mixes and the measured mouth motion.
 
 Use Node 22 or later, Python 3, FFmpeg and Noto Sans. Run these commands from this directory on a fresh checkout.
 
@@ -55,4 +55,4 @@ bash src/setup.sh
 bash src/make.sh
 ```
 
-To run just the simulations, use `node src/report.js` and `node src/tides.js` after creating the build directory. To review the scene sequence, run `node src/render.js Island proof '' Island 640`. The last step in the full build verifies the frame counts, motion, audio, metadata and embedded subtitles against their sources.
+To run just the simulations, use `node src/report.js` and `node src/tides.js` after creating the build directory. To review the scene sequence, run `node src/render.js Island proof '' Island 640`. The last step in the full build verifies the frame counts, motion, audio, metadata and English SRT files against their sources, including embedded tracks when present.

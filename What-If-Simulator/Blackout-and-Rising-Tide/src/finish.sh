@@ -29,7 +29,14 @@ for name; do
    input=(-i "build/part-$clip.mp4")
  fi
  title=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["title"])' "film/$name.json")
- ffmpeg -y -v error "${input[@]}" -i "build/$name/English.m4a" -i "film/$name.en.srt" \
-   -map 0:v -map 1:a -map 2:s -c:v copy -c:a copy -c:s mov_text -metadata title="$title" \
-   -metadata:s:a:0 language=eng -metadata:s:s:0 language=eng -disposition:s:0 0 -movflags +faststart "film/$name.mp4"
+ # Portrait cuts already include the English text in the picture.
+ subtitle_input=()
+ subtitle_output=()
+ if [[ "$clip" = film ]]; then
+   subtitle_input=(-i "film/$name.en.srt")
+   subtitle_output=(-map 2:s -c:s mov_text -metadata:s:s:0 language=eng -disposition:s:0 0)
+ fi
+ ffmpeg -y -v error "${input[@]}" -i "build/$name/English.m4a" "${subtitle_input[@]}" \
+   -map 0:v -map 1:a "${subtitle_output[@]}" -c:v copy -c:a copy -metadata title="$title" \
+   -metadata:s:a:0 language=eng -movflags +faststart "film/$name.mp4"
 done
