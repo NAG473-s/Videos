@@ -1,3 +1,5 @@
+import { createCoin } from './coin.js';
+import { createTunnel } from './tunnel.js';
 import { createSnow } from './snow.js';
 import { createTracks } from './tracks.js';
 import * as T from 'three';
@@ -9,7 +11,7 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 const params = new URLSearchParams(location.search),
   mode = params.get('mode'),
-  portrait = ['short', 'bells', 'cars', 'gifts', 'tracks', 'snow'].includes(mode),
+  portrait = ['short', 'bells', 'cars', 'gifts', 'tracks', 'snow', 'tunnel', 'coin'].includes(mode),
   size = Number(params.get('size') || 1280);
 const w = portrait ? Math.round((size * 9) / 16) : size,
   h = portrait ? size : Math.round((size * 9) / 16);
@@ -1410,6 +1412,8 @@ const setup = {
   gifts: createGifts,
   tracks: createTracks,
   snow: createSnow,
+  tunnel: createTunnel,
+  coin: createCoin,
 }[mode];
 if (setup) {
   const shot = setup({
@@ -1472,7 +1476,7 @@ if (setup) {
   if (!params.has('offline')) {
     const start = performance.now();
     const play = (now) => {
-      shot(((now - start) / 1000) % 26.5, false);
+      shot(((now - start) / 1000) % (['tunnel', 'coin'].includes(mode) ? 21.5 : 26.5), false);
       requestAnimationFrame(play);
     };
     requestAnimationFrame(play);

@@ -23,6 +23,8 @@ Both cuts use original Three.js models and animation. The fictional crossover in
 
 [Play Floor 06 — Which Snowman Ate My Car?](Floor-06/README.md) Pick a snowman before the countdown ends.
 
+[Play Floor 07 — Which Tunnel Saves My Car?](Floor-07/README.md) Match the symbols before the gates close.
+
 ## Shorts thumbnail
 
 The [portrait cover](One-Drift-Short.jpg) is a 1080 × 1920 illustration generated from the Three.js cover art. For YouTube, use the [Short with the cover at the end](Drift-Shift-Short-With-Cover.mp4). In the YouTube mobile app, select a frame around 29.5 seconds as the thumbnail. This version keeps the original 702 video frames and adds 12 frames of cover art. Run `bash short-cover.sh` from `DriftShift/src` to rebuild it.

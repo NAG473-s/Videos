@@ -22,6 +22,19 @@ function encode_film() {
 case "$1" in
   wide) encode_film wide 1680 Drift-Shift ;;
   short) encode_film short 702 Drift-Shift-Short ;;
+  tunnel|coin)
+    if [ "$1" = tunnel ]; then
+      folder=Floor-07/
+      name=Toll-Pass
+    else
+      folder=Floor-08/
+      name=Last-Coin
+    fi
+    for num in $(seq 516 527); do
+      printf -v frame "%05d" "$num"
+      cp "../$folder$name.jpg" "build/${1}1920/$frame.jpg"
+    done
+    encode_film "$1" 528 "$name" "$folder" ;;
   bells|cars|gifts|tracks|snow)
     if [ "$1" = "snow" ]; then
       folder=Floor-06/
