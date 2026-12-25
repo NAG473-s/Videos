@@ -1,0 +1,6 @@
+0|N|One raft. Twelve seats. A hundred people on a sinking island.
+5|N|First come, first served? Seventy-nine people reach the lighthouse.
+10|C|Reset the raft. This time I want the twelve slowest on board.
+15|N|Now the people who needed a lift actually get one.
+20|N|Same boat. Same tide. Eighty-five people safe.
+25|N|We saved six more people just by changing the passenger list.

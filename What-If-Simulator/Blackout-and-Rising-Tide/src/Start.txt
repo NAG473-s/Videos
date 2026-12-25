@@ -1,0 +1,6 @@
+0|N|This guy is slower than every zombie on the pier.
+5|C|Just you this time, Kit. Everybody else, wait.
+10|N|Eight seconds early. Now he's ahead of all ninety-nine runners.
+15|N|He makes it all the way to the ferry.
+20|N|But his ticket is still in line when the zombies catch him.
+25|N|He gained eighteen seconds. The boat gained zero passengers.

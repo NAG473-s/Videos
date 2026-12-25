@@ -1,0 +1,6 @@
+0|N|Where would you hide in a crowd running from zombies?
+5|N|Kit picks the middle. Five whole rows behind him.
+10|C|Center team, where did he go?
+15|N|All five rows just ran past him.
+20|N|He lasted twenty-five seconds. Now for the really bad news.
+25|N|In thirty more races, that middle spot never got him home.

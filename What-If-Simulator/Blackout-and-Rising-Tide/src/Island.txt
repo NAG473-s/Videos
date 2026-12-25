@@ -1,0 +1,108 @@
+0|N|Take a good look at that little red lighthouse.
+5|N|In forty-one seconds the bridge below it will be underwater.
+10|N|There are a hundred people on the wrong side of that bridge.
+15|C|Kestrel here. We have one raft. Twelve seats.
+20|N|Who gets them? The first twelve in line, or the twelve slowest runners?
+25|N|I thought I knew the answer. Then I watched the long bridge.
+30|N|This is Rising Tide. Welcome back to What If Simulator.
+35|N|Mara's ferry just found an island that's disappearing under the waves.
+40|C|I can see the tower. Get everyone to high ground!
+45|N|Here's your shortest escape. Seventy meters from the sand to the tower.
+50|N|But the wooden bridge only lets one person through every six tenths of a second.
+55|N|The long way is ninety-six meters. That's a lot of extra running.
+60|N|It's also three times as fast at the entrance.
+65|N|And it's higher. You get six and a half extra seconds before it goes under.
+70|N|One more rule. Each row sets off half a second after the row ahead.
+75|N|See the little yellow marker? That runner is our slowest, right at the back.
+80|C|No raft on this run. Let's see what the bridge can do.
+85|N|If you were on the beach, would you follow the crowd?
+90|N|Everybody takes the shortcut. One hundred people, one wooden bridge.
+95|N|The back row is finally moving. The front is already halfway to the entrance.
+100|N|Notice how much empty space there is out on the bridge.
+105|N|There's a reason for that. Watch the narrow opening between those posts.
+110|C|One at a time! Keep it moving!
+115|N|Once you're on the boards you can run as fast as you like.
+120|N|Getting past the posts is a different story.
+125|N|Three people are safe after twenty-four seconds.
+130|N|Ten at twenty-eight. And there's a crowd still waiting on the sand.
+135|N|Look at the water now. It's almost level with the boards.
+140|N|Twenty-seven across. One second left.
+145|C|Wooden bridge is gone. Get me a count.
+150|N|Thirty made it. Seventy stranded. We didn't even fill half the hill.
+155|N|I want to show you something odd about the last few seconds.
+160|N|These runners are already on the bridge. They cleared the line.
+165|N|They still have to finish crossing before the water takes the path.
+170|N|So could the longer route actually get people there sooner?
+175|C|Split the rows. Half to the rocks, half to the boards.
+180|N|This time every other person takes the high road.
+185|N|Same beach. Same runners. Fifty on each route.
+190|N|The first turn makes the difference really obvious.
+195|N|A line is forming at the wooden bridge. The rock path is flowing.
+200|N|But watch the finish. The shortcut gets there first.
+205|C|One on the hill. Where's the second group?
+210|N|Still running. The long route has sixty-four meters left after the entrance.
+215|N|That's twice the length of the wooden crossing.
+220|N|Here they come. Eighteen people on the hill at thirty-two seconds.
+225|N|Thirty-one at thirty-six seconds. We've already beaten the entire first run.
+230|N|The water hits the wood. Twenty-three people lose their route.
+235|C|Keep the high road moving! You've still got time.
+240|N|Now the rocks disappear too. Who won the race between the bridges?
+245|N|Twenty-seven on the short route. Thirty-seven on the long one.
+250|N|Sixty-four safe. More than double our first attempt.
+255|N|But the yellow marker is missing. Our slowest runner took the long way.
+260|N|Even with an empty bridge, that run was going to take too long.
+265|C|Let's put the quicker runners on the rocks.
+270|N|We sort everybody by speed before we start.
+275|N|The slowest forty take the short bridge. The fastest sixty take the rocks.
+280|N|The yellow marker is on the wood this time.
+285|C|Two routes, same hill. Go!
+290|N|Now watch what happens to the first arrival.
+295|N|Twenty-four seconds. Empty hill. Last time we already had somebody up here.
+300|N|Twenty-eight seconds. Still empty. Did we just make it worse?
+305|N|Wait. Watch both ends of the path.
+310|N|Thirty point two seconds. The first runners arrive at exactly the same time.
+315|C|They're coming up both sides!
+320|N|Eight on the hill at thirty-two seconds. Twenty-four at thirty-six.
+325|N|Then forty-seven. Here comes the wave.
+330|N|Seventeen people made it across the wood. How about the long route?
+335|N|Fifty-six out of sixty. Only four missed it.
+340|N|That's seventy-three in all. But our slowest runner still gets stuck.
+345|N|Now it's time for the twelve seats we've been saving.
+350|C|The raft leaves at fourteen seconds. One trip only.
+355|N|It takes twenty-five seconds on the water. Everybody aboard reaches the hill.
+360|N|First, let's give the seats to the first twelve people in line.
+365|N|That's the whole first row, and two from the second.
+370|N|Everyone else keeps the route we assigned by speed.
+375|C|Push off! See you on the other side.
+380|N|No line. No posts. No need to outrun a wave.
+385|N|But look at the two bridges behind us. They're still crowded.
+390|N|The raft reaches the hill at thirty-nine seconds, just ahead of the wave.
+395|N|Fifteen from the boards. Fifty-two from the rocks. Twelve from the raft.
+400|N|Seventy-nine. Hold on. We added twelve seats and only gained six people.
+405|N|Some of our passengers would have made it on foot.
+410|N|And our slowest runner is still out there when the bridge disappears.
+415|C|Reset the raft. This time I want the twelve slowest on board.
+420|N|Here's a detail I love. Every empty spot comes off the same bridge.
+425|N|All twelve passengers were originally assigned to the short route.
+430|N|So the rock path has exactly the same sixty runners as before.
+435|N|The raft is away. There's our yellow marker, right on the bow.
+440|C|I see the landing. Everybody ready?
+445|N|Thirty-nine seconds. Twelve more people on the hill.
+450|N|Now count the wooden bridge. Seventeen made it, just like before.
+455|N|And the rocks still give us fifty-six.
+460|N|Eighty-five in all. This time every seat bought us an extra rescue.
+465|N|But what if we just happened to get a really slow front row?
+470|N|Let's test thirty different groups. Same bridges, different running speeds.
+475|N|Each group tries every plan. That's another hundred and fifty races.
+480|N|The shortcut alone averages just under thirty people.
+485|N|Splitting evenly gets us about sixty-one. Sorting by speed takes us past seventy.
+490|N|Give the raft to the front of the line, and we're up to seventy-six.
+495|N|Give it to the slowest twelve, and we average just over eighty-three.
+500|N|That's about seven more people per trip, with the very same raft.
+505|N|So why do I keep looking back at the wooden bridge?
+510|N|Because even our best plan left fifteen people behind on this run.
+515|N|Eleven of them were headed for that little gap between the posts.
+520|N|We spent all this time choosing who gets to ride.
+525|N|Maybe the next question is how to get rid of that line.
+530|C|Kestrel to the lighthouse. Keep that light on.
+535|N|You get one upgrade. A wider bridge, or a second raft?

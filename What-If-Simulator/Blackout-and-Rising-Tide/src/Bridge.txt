@@ -1,0 +1,6 @@
+0|N|Two paths off a sinking island. Which one would you take?
+5|N|Seventy meters of beach and boards, or ninety-six over the rocks?
+10|C|Split the rows. Half to the rocks, half to the boards.
+15|N|The short route wins the first race. Then it disappears.
+20|N|The rocks get another six and a half seconds.
+25|N|Thirty-seven safe on the long route. Ten more than the shortcut.

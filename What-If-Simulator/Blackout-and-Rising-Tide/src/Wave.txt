@@ -1,0 +1,6 @@
+0|N|A hundred runners. Forty-one seconds before this bridge goes under.
+5|N|It's the shortest path to the lighthouse. Would you take it?
+10|C|One at a time! Keep it moving!
+15|N|Ten across. Twenty-seven. Here comes the wave!
+20|C|Wooden bridge is gone. Get me a count.
+25|N|Thirty safe. Seventy stranded. Maybe take the long way.

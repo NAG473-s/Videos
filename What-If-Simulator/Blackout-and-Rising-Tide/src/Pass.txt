@@ -1,0 +1,6 @@
+0|N|This ticket scanner cost us twenty-eight seats on the last ferry.
+5|N|A hundred runners. A hundred and twenty zombies. Sixty-one survivors.
+10|C|Wristbands for everyone. One tap and you're through.
+15|N|Each gate takes a tenth of a second instead of half a second.
+20|N|Same runners. Same zombies. Eighty-nine people get out.
+25|N|The slowest runner still needs one more thing. A head start.

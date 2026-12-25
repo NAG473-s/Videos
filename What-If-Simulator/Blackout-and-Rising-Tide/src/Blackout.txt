@@ -1,0 +1,108 @@
+0|C|Kit, I can see you! Stay at the scanner!
+5|N|He made it all the way to the ferry. He's got a ticket.
+10|N|And in less than a second, he's going to lose this race.
+15|N|Unless we change one tiny thing about that machine.
+20|N|Last time, a car alarm turned a hundred and twenty zombies around.
+25|N|We got every single passenger out. Today the zombies ignore the noise.
+30|C|Control to all gates. We have a hundred runners coming your way.
+35|N|Welcome back to What If Simulator. This is Blackout.
+40|N|You gave Kit two options. A head start, or a place in the middle.
+45|N|Take a second. Which would you choose for the guy in yellow?
+50|N|Here's what he's up against. Every zombie follows the nearest runner.
+55|N|One tag takes you out. And the pier is wide open.
+60|N|The ferry has three gates. Each one scans two tickets a second.
+65|N|Kit starts in the last row, way out on the right.
+70|N|He's also slower than every zombie on this pier.
+75|C|Keep the right lane open. Watch for that yellow jacket.
+80|N|Let's run it once with no favors. Same starting positions as yesterday.
+85|N|And keep an eye on the clock when Kit disappears.
+90|C|All gates ready. Start the clock!
+95|N|They're off. The front row looks comfortable. Kit's drifting backwards.
+100|N|That little triangle marks him even when the crowd gets thick.
+105|N|There's a pretty good gap behind him. For now.
+110|N|See the green dot peeling away from the others?
+115|N|It's got a straight line to Kit, and nobody's closer.
+120|C|Kit, move! Right behind you!
+125|N|There it is. Sixteen point three seconds. First one out.
+130|N|The first passenger won't even reach the boat for another seven seconds.
+135|N|Meanwhile, three perfectly good scanners are doing absolutely nothing.
+140|N|Now they're working. Twenty-one aboard at twenty-eight seconds.
+145|N|Forty-five. The line's getting shorter, but for the wrong reason.
+150|C|They're at the gates. Pull the ramps!
+155|N|Sixty-one on the ferry. Thirty-nine caught. And no Kit.
+160|N|So let's give him something none of the other runners get.
+165|N|Eight seconds with this whole pier to himself.
+170|N|At his speed, that's a little over seventeen meters.
+175|C|Just you this time, Kit. Everybody else, wait.
+180|N|Look how far past the first row he gets.
+185|N|That yellow jacket is out in front. Now release everybody else.
+190|N|Here's the best part. The same zombie has to pick a different target.
+195|N|Remember the sixteen second mark? Watch it go by.
+200|C|He's still up! Keep him in sight.
+205|N|Someone else gets tagged at twenty-two and a half seconds.
+210|N|That buys Kit just enough time to get close to the right gate.
+215|N|But look at the people overtaking him. They're getting there first.
+220|N|He's running toward a line that's growing faster than it moves.
+225|C|Kit, I can see you! Stay at the scanner!
+230|N|He's stopped running. The horde hasn't.
+235|N|Thirty-four point six seconds. Tagged in line, with his ticket ready.
+240|N|He stayed in the game eighteen seconds longer. How many more people escaped?
+245|N|Zero. Same sixty-one people aboard by count.
+250|N|Even the totals at each gate match. Seventeen, twenty-three, twenty-one.
+255|N|We changed the order of the race, but the gates stayed just as slow.
+260|N|Maybe the middle of the crowd can keep him safe.
+265|C|Number forty-five, trade places with Kit.
+270|N|No head start this time. He's right in the middle of the square.
+275|N|If you picked this spot, I think I know why.
+280|N|There are five rows between Kit and anything coming up behind him.
+285|N|Every one of those runners is a closer target.
+290|N|Except there's a tiny hole opening up in that theory.
+295|C|Center team, where did he go?
+300|N|Those five rows are faster than Kit. They just ran right past him.
+305|N|Now he's the back of the pack again.
+310|N|Twenty-four point nine seconds. He doesn't even get to the scanner.
+315|N|And number forty-five, who gave up that middle spot?
+320|N|Caught too. Neither one of them got a seat.
+325|N|Here's a number you're going to recognize. Sixty-one.
+330|N|Three different starts. Three identical scores. So what would you change next?
+335|N|I kept coming back to this frame. Kit's foot is on the ramp.
+340|N|The light above his head is still red.
+345|N|What if everybody could check in before the race?
+350|C|Wristbands for everyone. One tap and you're through.
+355|N|That takes the gate time from half a second to one tenth.
+360|N|We'll put Kit back in his original spot. No free start.
+365|N|If the gates really are the problem, this should show it.
+370|C|All three readers are live. Go!
+375|N|Watch the first sixteen seconds. It's the same chase.
+380|N|And the same first tag. Kit never gets to use his wristband.
+385|N|Now watch the gates. Hardly anybody has to stop.
+390|N|Thirty people aboard. The old scanners had twenty-one at this point.
+395|N|At thirty-two seconds, seventy-two people are already safe.
+400|C|Right gate's clear. That's the last one!
+405|N|Eighty-nine people made it. That's twenty-eight extra seats filled.
+410|N|But the yellow jacket is still missing.
+415|N|So here's my last bet. Put those two failed rescues together.
+420|N|Eight seconds alone for Kit. Fast wristbands for everybody.
+425|C|Kit, you're first. Go get that seat.
+430|N|He's clear of the pack. And this time there's almost no line.
+435|N|Remember the light? This is the exact spot where we lost him.
+440|N|Thirty-three point seven seconds. It's green.
+445|C|He's on board! I've got number one hundred!
+450|N|Ninety seats filled. Ten people still didn't make it.
+455|N|There's a trap here, though. We know this particular crowd really well.
+460|N|So I shuffled the zombies, changed the speeds, and ran it again.
+465|N|Thirty new crowds. Five plans each. A hundred and fifty more races.
+470|N|This time I kept two scores. Total passengers, and rides home for Kit.
+475|N|The normal start averaged about sixty-five passengers. Kit got zero rides.
+480|N|The middle also averaged about sixty-five. Still zero for Kit.
+485|N|The head start finally got him aboard nine times out of thirty.
+490|N|So the two choices that looked tied actually had very different endings.
+495|N|Fast readers alone got almost eighty-nine people out on average.
+500|N|And Kit? Zero. Even with the fastest gates on the pier.
+505|N|Give him both changes, and he makes twenty-eight boats out of thirty.
+510|N|Look at the difference in the averages. Just over one extra passenger.
+515|N|It's easy to miss that one person when you're watching a counter.
+520|N|It's a little harder when you know what color he's wearing.
+525|C|We're clear of the harbor. There's a light off the bow.
+530|N|See that island? There are a hundred people waiting on it.
+535|N|And the path to the lighthouse just started disappearing.
