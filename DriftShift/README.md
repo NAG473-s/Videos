@@ -27,6 +27,12 @@ Both cuts use original Three.js models and animation. The fictional crossover in
 
 [Play Floor 08 — Which Cup Hides My Last Coin?](Floor-08/README.md) Track the last toll coin through six swaps.
 
+[Play Floor 09 — Which Piggy Bank Is Full?](Floor-09/README.md) Compare the rebounds in slow motion.
+
+[Play Floor 10 — Which Button Stops My Car?](Floor-10/README.md) Trace a brake wire before the bridge runs out.
+
+[Play Floor 11 — Which Balloon Is Leaking?](Floor-11/README.md) Spot the escaping air high above the islands.
+
 ## Shorts thumbnail
 
 The [portrait cover](One-Drift-Short.jpg) is a 1080 × 1920 illustration generated from the Three.js cover art. For YouTube, use the [Short with the cover at the end](Drift-Shift-Short-With-Cover.mp4). In the YouTube mobile app, select a frame around 29.5 seconds as the thumbnail. This version keeps the original 702 video frames and adds 12 frames of cover art. Run `bash short-cover.sh` from `DriftShift/src` to rebuild it.

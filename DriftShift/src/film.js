@@ -1,3 +1,6 @@
+import { createLift } from './lift.js';
+import { createBrakes } from './brakes.js';
+import { createBank } from './bank.js';
 import { createCoin } from './coin.js';
 import { createTunnel } from './tunnel.js';
 import { createSnow } from './snow.js';
@@ -11,7 +14,19 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 const params = new URLSearchParams(location.search),
   mode = params.get('mode'),
-  portrait = ['short', 'bells', 'cars', 'gifts', 'tracks', 'snow', 'tunnel', 'coin'].includes(mode),
+  portrait = [
+    'short',
+    'bells',
+    'cars',
+    'gifts',
+    'tracks',
+    'snow',
+    'tunnel',
+    'coin',
+    'bank',
+    'brakes',
+    'lift',
+  ].includes(mode),
   size = Number(params.get('size') || 1280);
 const w = portrait ? Math.round((size * 9) / 16) : size,
   h = portrait ? size : Math.round((size * 9) / 16);
@@ -1414,6 +1429,9 @@ const setup = {
   snow: createSnow,
   tunnel: createTunnel,
   coin: createCoin,
+  bank: createBank,
+  brakes: createBrakes,
+  lift: createLift,
 }[mode];
 if (setup) {
   const shot = setup({
@@ -1476,7 +1494,15 @@ if (setup) {
   if (!params.has('offline')) {
     const start = performance.now();
     const play = (now) => {
-      shot(((now - start) / 1000) % (['tunnel', 'coin'].includes(mode) ? 21.5 : 26.5), false);
+      shot(
+        ((now - start) / 1000) %
+          (['tunnel', 'coin'].includes(mode)
+            ? 21.5
+            : ['bank', 'brakes', 'lift'].includes(mode)
+              ? 23.5
+              : 26.5),
+        false,
+      );
       requestAnimationFrame(play);
     };
     requestAnimationFrame(play);

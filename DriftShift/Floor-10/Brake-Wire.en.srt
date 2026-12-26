@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:01,980
+A pig stole my car!
+
+2
+00:00:02,040 --> 00:00:04,000
+He's heading for the edge!
+
+3
+00:00:04,100 --> 00:00:06,490
+One button hits the brakes.
+
+4
+00:00:06,600 --> 00:00:09,080
+Follow the wire from the stop sign.
+
+5
+00:00:09,160 --> 00:00:10,960
+Careful where they cross.
+
+6
+00:00:11,000 --> 00:00:12,940
+A, B, or C?
+
+7
+00:00:13,000 --> 00:00:15,950
+[Three countdown beeps]
+
+8
+00:00:16,010 --> 00:00:17,350
+Hit C!
+
+9
+00:00:17,390 --> 00:00:18,420
+[Tires squeal]
+
+10
+00:00:18,480 --> 00:00:20,020
+We stopped!
+
+11
+00:00:20,640 --> 00:00:23,440
+Since when can pigs fly?
